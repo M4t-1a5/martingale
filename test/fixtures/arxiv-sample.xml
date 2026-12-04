@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:arxiv="http://arxiv.org/schemas/atom">
+  <title type="html">ArXiv Query: search_query=cat:q-fin.*</title>
+  <!-- Échantillon synthétique au format de l’API arXiv, pour les tests hors ligne. -->
+  <entry>
+    <id>http://arxiv.org/abs/2612.00001v2</id>
+    <published>2026-12-01T18:00:00Z</published>
+    <title>Rough Volatility and
+      the Implied Skew: A Note</title>
+    <summary>We revisit rough volatility models with Hurst exponent H &lt; 1/2. The implied volatility skew explodes at short maturities. We calibrate on SPX options &amp; VIX.</summary>
+    <author><name>A. Author</name></author>
+    <author><name>B. Author</name></author>
+    <arxiv:primary_category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.MF"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.00002v1</id>
+    <published>2026-12-01T17:00:00Z</published>
+    <title><![CDATA[Deep Hedging under Transaction Costs]]></title>
+    <summary>A neural network learns a hedging policy for options with proportional costs. Results improve on delta hedging.</summary>
+    <author><name>C. Un</name></author><author><name>D. Deux</name></author><author><name>E. Trois</name></author><author><name>F. Quatre</name></author><author><name>G. Cinq</name></author>
+    <category term="q-fin.CP"/>
+  </entry>
+</feed>

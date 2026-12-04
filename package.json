@@ -1,0 +1,19 @@
+{
+  "name": "martingale",
+  "version": "1.0.0",
+  "description": "Martingale — revue quotidienne de finance quantitative : un modèle par jour, dix minutes de lecture.",
+  "type": "module",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "INGEST=off node --watch server/index.js",
+    "test": "node --test test/*.test.js",
+    "ingest": "node server/ingest/run.js",
+    "build": "node scripts/build-artifact.js",
+    "build:pages": "node scripts/build-pages.js"
+  }
+}
