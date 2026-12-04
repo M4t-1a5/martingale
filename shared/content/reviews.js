@@ -1,6 +1,5 @@
 // Martingale — revue scientifique et revue de presse.
 // Les dépôts récents proviennent des listes arXiv q-fin de novembre 2026.
-// La revue de presse synthétise des sources publiques ; chaque item cite ses sources.
 
 export const SCIENCE_RECENT = [
   {
@@ -188,69 +187,5 @@ export const SCIENCE_CLASSICS = [
   },
 ];
 
-export const PRESS = [
-  {
-    id: 'press-2026-11-29-actions',
-    date: '2026-11-29',
-    section: 'Marchés',
-    title: 'Wall Street signe sa meilleure semaine depuis avril 2025',
-    text: `Le S&P 500 a gagné 5,6 % sur la semaine du 23 au 27 novembre et le Nasdaq 6,7 %, après une semaine précédente difficile. Les petites capitalisations ont suivi. Sur le mois, le bilan reste négatif : environ −3,7 % pour le S&P 500 et −5,1 % pour le Nasdaq. Les chiffres exacts varient légèrement selon les récapitulatifs.`,
-    sources: [
-      { name: 'Navera Research', url: 'https://naveraresearch.substack.com/p/week-that-was-stock-breadth-credit-november-29-2026' },
-      { name: 'Atrani Capital', url: 'https://atranicapital.substack.com/p/week-48-market-update-for-november-86e' },
-    ],
-  },
-  {
-    id: 'press-2026-11-30-fed',
-    date: '2026-11-30',
-    section: 'Banques centrales',
-    title: 'La Fed attendue en hausse de 25 points de base le 9 décembre',
-    text: `Le marché anticipe un relèvement d’un quart de point de la fourchette des fed funds, aujourd’hui à 3,75–4,00 %, lors de la réunion du 9 décembre, et au moins une hausse supplémentaire au premier trimestre 2027. Oxford Economics juge que le marché surestime la probabilité d’une hausse de 50 points.`,
-    sources: [
-      { name: 'Oxford Economics', url: 'https://www.oxfordeconomics.com/resource/us-pce-nowcast-broadening-pressures-lock-in-december-rate-hike/' },
-      { name: 'Clearbrook', url: 'https://www.clearbrookglobal.com/weekly-market-commentary-november-30-2026/' },
-    ],
-  },
-  {
-    id: 'press-2026-11-30-bce',
-    date: '2026-11-30',
-    section: 'Banques centrales',
-    title: 'BCE : un compte rendu d’octobre jugé restrictif',
-    text: `Le taux de dépôt de la BCE est à 2,50 %. Le compte rendu de la réunion d’octobre a été lu comme restrictif, et certaines analyses évoquent une hausse à 2,75 % le 17 décembre, sans consensus établi. Le rendement du Bund à 10 ans a reculé de 3 points de base sur la semaine, à 3,27 %.`,
-    sources: [
-      { name: 'Investomine', url: 'https://investomine.substack.com/p/weekly-market-report27-november-2026' },
-    ],
-  },
-  {
-    id: 'press-2026-11-27-obligations',
-    date: '2026-11-27',
-    section: 'Taux',
-    title: 'Les taux courts montent, la courbe américaine s’aplatit',
-    text: `Les anticipations de hausse ont poussé les rendements à court terme vers le haut et aplati l’écart 2 ans-10 ans. Le marché obligataire américain a pourtant signé une deuxième semaine positive. Côté inflation, l’indice PCE est ressorti à 3,8 % sur un an et à 3,3 % hors énergie et alimentation, selon les récapitulatifs de la semaine.`,
-    sources: [
-      { name: 'Atrani Capital', url: 'https://atranicapital.substack.com/p/week-48-market-update-for-november-86e' },
-      { name: 'T. Rowe Price, Weekly Markets Wrap', url: 'https://www.troweprice.com/content/dam/gdx/pdfs/Weekly%20Markets%20Wrap.pdf' },
-    ],
-  },
-  {
-    id: 'press-2026-11-12-quants',
-    date: '2026-11-12',
-    section: 'Gestion quantitative',
-    title: 'Octobre contrasté pour les fonds quantitatifs',
-    text: `En Chine, les fonds quantitatifs indexés sur le CSI 1000 ont perdu 16,7 % en octobre, effaçant leurs gains de l’année. Aux États-Unis, l’indice HFRI pondéré recule d’environ 1,4 % sur le mois. Le suivi de tendance résiste : l’indice SG Trend affiche environ +14,9 % depuis janvier malgré un octobre à −0,8 %.`,
-    sources: [
-      { name: 'Hedgeweek', url: 'https://hedgeweek.com/news/china-quant-hedge-funds-suffer-double-digit-losses-in-october-tech-rout' },
-      { name: 'HFR', url: 'https://www.hfr.com/' },
-    ],
-  },
-  {
-    id: 'press-2026-11-09-tech',
-    date: '2026-11-09',
-    section: 'Gestion alternative',
-    title: 'La chute de la tech efface les gains annuels de nombreux hedge funds',
-    text: `Selon la revue de presse d’Opalesque du 9 novembre, la baisse des valeurs technologiques de la semaine a effacé les gains de l’année de nombreux fonds, qui ont allégé leurs positions sur les valeurs liées à l’intelligence artificielle.`,
-    sources: [
-      { name: 'Opalesque', url: 'https://www.opalesque.com/717040/Opalesque_Roundup_Hedge_funds_dump_AI_stocks_cut704.html' },
-    ],
-  },
-];
+// La revue de presse vit dans press.js, mise à jour chaque matin.
+export { PRESS } from './press.js';
