@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-04-actions',
+    date: '2026-12-04',
+    section: 'Marchés',
+    title: 'Les semi-conducteurs font chuter Wall Street',
+    text: `Le S&P 500 a perdu 1,47 % vendredi, à 7 297,07 points, le Nasdaq 2,37 %, à 24 186,78 points, et le Dow Jones 0,77 %, à 50 760,79 points. Nvidia a reculé de 7,81 %, après un article du Wall Street Journal selon lequel les revenus annualisés d’OpenAI seraient inférieurs à ses prévisions internes. À Paris, le CAC 40 a cédé 0,22 %, à 8 347,40 points, mais gagne 2,35 % sur la semaine.`,
+    sources: [
+      { name: 'Swingfolio', url: 'https://swingfolio.com/daily/us/2026-12-04/afternoon' },
+      { name: 'CEO Economy', url: 'https://ceoeconomy.com/article/nyse-market-close-2026-12-04' },
+      { name: 'Option Finance', url: 'https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-04-le-cac-40-stoppe-sa-serie-lia-questionne-encore.html' },
+    ],
+  },
+  {
+    id: 'press-2026-12-04-emploi',
+    date: '2026-12-04',
+    section: 'Macro',
+    title: 'États-Unis : l’emploi recule de 6 000 postes en novembre',
+    text: `Selon le Bureau of Labor Statistics, les créations d’emplois non agricoles sont quasi nulles en novembre (−6 000), loin d’un consensus situé entre 80 000 et 90 000 selon les sources. Le gain d’octobre est révisé de 165 000 à 144 000. Le taux de chômage baisse pourtant de 4,1 % à 4,0 %, surtout parce que la population active se contracte : le taux de participation passe de 61,9 % à 61,8 %.`,
+    sources: [
+      { name: 'BLS, Employment Situation', url: 'https://www.bls.gov/news.release/empsit.nr0.htm' },
+      { name: 'Morningstar', url: 'https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts' },
+      { name: 'Advisor Perspectives', url: 'https://www.advisorperspectives.com/dshort/updates/2026/12/04/jobs-report-employment-november-2026' },
+    ],
+  },
+  {
+    id: 'press-2026-12-04-fed',
+    date: '2026-12-04',
+    section: 'Taux',
+    title: 'Malgré l’emploi, une hausse de la Fed reste attendue le 9 décembre',
+    text: `Les rendements du Trésor américain ont reculé après le rapport sur l’emploi, le 10 ans restant autour de 5 % ; l’ampleur exacte du repli diffère selon les relevés de clôture. D’après l’outil FedWatch du CME cité par la presse, la probabilité d’une hausse de 25 points de base le 9 décembre dépasse toujours 90 %, ce qui porterait la fourchette des fed funds à 4,00–4,25 %. Certains économistes jugent qu’une hausse en janvier devient moins probable.`,
+    sources: [
+      { name: 'BigGo Finance', url: 'https://finance.biggo.com/news/b8a5a6f8-00b4-4fa1-a297-40d773cc9b83' },
+      { name: 'TheStreet', url: 'https://thestreet.com/fed/december-fed-rate-hike-2027-forecast-november-jobs' },
+      { name: 'Investing Cube', url: 'https://www.investingcube.com/forex/us-nov-nfp-implications-for-treasury-yields-and-the-feds-decision/' },
+    ],
+  },
+  {
     id: 'press-2026-12-03-actions',
     date: '2026-12-03',
     section: 'Marchés',
