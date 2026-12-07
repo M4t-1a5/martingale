@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-07-or',
+    date: '2026-12-07',
+    section: 'Matières premières',
+    title: 'L’or monte pour la quatrième séance avant la Fed',
+    text: `L’once d’or au comptant a progressé jusqu’à 0,6 %, vers 3 819 dollars, dans la nuit de dimanche à lundi, sa quatrième hausse d’affilée après un gain de près de 4 % la semaine précédente. Le recul surprise des offres d’emploi américaines a un peu modéré les anticipations de resserrement, même si les swaps intègrent toujours une hausse d’un quart de point mercredi. Le métal reste en route pour sa plus faible performance annuelle depuis 2013.`,
+    sources: [
+      { name: 'Investing.com', url: 'https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815' },
+      { name: 'Yahoo Finance', url: 'https://finance.yahoo.com/markets/commodities/articles/gold-rises-fourth-day-traders-011503119.html' },
+      { name: 'GazeWire', url: 'https://gazewire.com/economy/precious-metals/gold-gains-a-fourth-session-as-traders-trim-bets-on-further-tightening' },
+    ],
+  },
+  {
+    id: 'press-2026-12-06-bitcoin',
+    date: '2026-12-06',
+    section: 'Structure de marché',
+    title: 'Le bitcoin au plus bas depuis février 2024',
+    text: `Le bitcoin est passé sous 48 000 dollars en fin de semaine, en baisse d’environ 38 % depuis début novembre et de 62 % sous son record de 126 200 dollars d’octobre 2025 ; les plus bas relevés diffèrent selon les plateformes, certaines citant un passage vers 42 000 dollars. La vente est attribuée aux craintes liées à la cryptographie post-quantique et à la hausse attendue des taux de la Fed. L’indice de peur et d’avidité de CoinMarketCap a touché un plus bas historique.`,
+    sources: [
+      { name: 'Crypto Briefing', url: 'https://cryptobriefing.com/quantum-computing-fears-create-market-turbulence/' },
+      { name: 'Coindoo', url: 'https://coindoo.com/bitcoin-3-year-low-quantum-panic/' },
+      { name: 'BigGo Finance', url: 'https://finance.biggo.com/news/6514d43c-c889-4352-860e-8a5fb8af076e' },
+    ],
+  },
+  {
+    id: 'press-2026-12-04-nvidia',
+    date: '2026-12-04',
+    section: 'Marchés',
+    title: 'Nvidia reporte la publication de ses comptes trimestriels',
+    text: `Nvidia a déclaré vendredi à la SEC ne pas pouvoir déposer à temps son rapport 10-Q du trimestre clos le 25 octobre, en raison d’une enquête interne lancée par son conseil d’administration le 8 novembre. Le 3 décembre, le groupe a jugé que ses conclusions antérieures sur l’efficacité de son contrôle interne ne devaient plus être retenues. Le titre a clôturé à 138,81 dollars (−7,81 %). Le délai supplémentaire court jusqu’au 9 décembre.`,
+    sources: [
+      { name: 'SEC, formulaire NT 10-Q', url: 'https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm' },
+      { name: 'Fortune', url: 'https://fortune.com/2026/12/04/nvidia-investigation-jay-puri-cenly-chen-jensen-alice-super-micro-computer/' },
+      { name: 'Yahoo Finance', url: 'https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-quarterly-filing-amid-222736785.html' },
+    ],
+  },
+  {
     id: 'press-2026-12-04-actions',
     date: '2026-12-04',
     section: 'Marchés',
