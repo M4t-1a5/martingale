@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-07-actions',
+    date: '2026-12-07',
+    section: 'Marchés',
+    title: 'Wall Street recule avant la Fed, Paris stable',
+    text: `Le S&P 500 a perdu 1,02 % lundi, à 7 222,54 points, le Nasdaq 1,49 %, à 23 826,04 points, et le Dow Jones 0,67 %, à 50 420,61 points. Nvidia, dont la publication trimestrielle est retardée, a été le principal frein du S&P 500, sur fond de doutes quant à la rentabilité de l’IA et après un rapport sur l’emploi décevant. À Paris, le CAC 40 a fini quasi inchangé (−0,01 %), à 8 346,75 points, après avoir monté de 0,37 % dans l’après-midi.`,
+    sources: [
+      { name: 'Stock Market Watch', url: 'https://stockmarketwatch.com/digest/2026-12-07' },
+      { name: 'NBC Palm Springs', url: 'https://www.nbcpalmsprings.com/business-finance-and-tech/2026/12/07/wall-street-closes-lower-as-dow-sp-500-and-nasdaq-decline' },
+      { name: 'Boursorama', url: 'https://www.boursorama.com/bourse/actualites/le-cac-40-finit-a-plat-la-fed-et-nvidia-donnent-le-la-eae1a4dbc7bcc04b48725e3f553556a1' },
+    ],
+  },
+  {
+    id: 'press-2026-12-07-taux',
+    date: '2026-12-07',
+    section: 'Taux',
+    title: 'Le dix ans américain tient autour de 5 % avant la Fed',
+    text: `Les rendements du Trésor ont peu bougé lundi, avant la dernière décision de l’année de la Fed. Selon CNBC, le dix ans cède 2 points de base, à 5,002 %, le deux ans reste vers 4,80 % et le trente ans vers 5,36 % ; d’autres relevés donnent 5,026 %. L’outil FedWatch du CME attribue plus de 94 % de probabilité à une hausse d’un quart de point mercredi. Le Trésor adjuge cette semaine 119 milliards de dollars de titres à 3, 10 et 30 ans.`,
+    sources: [
+      { name: 'CNBC', url: 'https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html' },
+      { name: 'WOL', url: 'https://www.wol.com/2026/12/07/treasury-yields-little-changed-ahead-of-fed-decision-key-auctions/' },
+      { name: 'Kiplinger', url: 'https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary' },
+    ],
+  },
+  {
+    id: 'press-2026-12-07-23-5',
+    date: '2026-12-07',
+    section: 'Structure de marché',
+    title: 'Les actions américaines passent à la cotation 23 heures sur 24',
+    text: `Depuis dimanche 21 heures (heure de New York), Nasdaq, NYSE Arca, Cboe EDGX, MEMX et 24X cotent les actions américaines 23 heures par jour, cinq jours par semaine, avec une pause commune de 20 heures à 21 heures pour passer à la date de négociation suivante. La séance de nuit n’accepte que des ordres à cours limité. Le marché principal du NYSE conserve ses horaires. La SEC avait conditionné son feu vert à la disponibilité des flux de données consolidés.`,
+    sources: [
+      { name: 'Nasdaq', url: 'https://www.nasdaq.com/press-release/us-stock-trading-now-runs-23-hours-day-five-days-week-2026-12-07' },
+      { name: 'Sidley', url: 'https://www.sidley.com/en/insights/newsupdates/2026/12/235-trading-begins-december-6-a-reminder-for-nasdaq-and-new-york-stock-exchangelisted-companies' },
+      { name: 'Yahoo Finance', url: 'https://finance.yahoo.com/markets/articles/wall-street-begins-trading-23-173847061.html' },
+    ],
+  },
+  {
     id: 'press-2026-12-07-or',
     date: '2026-12-07',
     section: 'Matières premières',
