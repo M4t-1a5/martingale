@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-08-europe',
+    date: '2026-12-08',
+    section: 'Marchés',
+    title: 'Les Bourses européennes reculent à la veille de la Fed',
+    text: `Le CAC 40 a cédé 0,43 % mardi, à 8 310,46 points, sa troisième séance de baisse d’affilée, après avoir touché en séance 8 405,98 points, un plus haut de trois mois. Stellantis a perdu 5,9 %, Capgemini a gagné 2,6 %. Le Stoxx 600 a abandonné ses gains du matin pour finir en repli de 0,3 %, à 653,23 points, et le DAX de 0,2 %. Thyssenkrupp a nettement chuté après avoir annoncé un flux de trésorerie disponible négatif pour l’exercice en cours.`,
+    sources: [
+      { name: 'Boursorama', url: 'https://www.boursorama.com/bourse/actualites/le-cac-40-poursuit-sa-glissade-a-la-veille-de-la-fed-66d1ec0253d91695753354c50fc248ba' },
+      { name: 'Zonebourse', url: 'https://www.zonebourse.com/actualite-bourse/le-cac-40-poursuit-sa-glissade-a-la-veille-de-la-fed-ce7850dadd88ff27' },
+      { name: 'MarketScreener', url: 'https://www.marketscreener.com/news/european-shares-end-lower-as-caution-sets-in-ahead-of-fed-decision-thyssenkrupp-falls-ce7850dadd8ff120' },
+    ],
+  },
+  {
+    id: 'press-2026-12-08-adjudication',
+    date: '2026-12-08',
+    section: 'Taux',
+    title: 'Le Trésor place 39 milliards de dollars à dix ans sous 5 %',
+    text: `Le Trésor américain a adjugé mardi 39 milliards de dollars de titres à dix ans au rendement de 4,977 %, légèrement sous le niveau du marché gris (4,986 %). Le ratio de couverture atteint 2,64, contre 2,60 en moyenne ; les enchérisseurs indirects ont pris 73,4 % de l’émission. Malgré cette demande correcte, le dix ans est resté au-dessus de 5 % : CNBC le relevait à 5,026 % dans la matinée, en hausse de 2 points de base, avant la décision de la Fed mercredi.`,
+    sources: [
+      { name: 'CNBC', url: 'https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html' },
+      { name: 'Helious', url: 'https://helious.io/news/auc-91282CRX1-2026-12-08/10-year-note-auction-in-line' },
+      { name: 'Babypips', url: 'https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-08' },
+    ],
+  },
+  {
+    id: 'press-2026-12-08-chine',
+    date: '2026-12-08',
+    section: 'Macro',
+    title: 'Chine : exportations en hausse de 30,2 % en novembre',
+    text: `Les exportations chinoises ont progressé de 30,2 % sur un an en novembre, à 429,73 milliards de dollars, un peu sous le consensus (30,5 %) et après 35,2 % en octobre. Les importations ont bondi de 41,8 %, à 312,19 milliards. L’excédent commercial du mois atteint 117,5 milliards de dollars et le cumul sur onze mois un record de 1 160 milliards. Les ventes vers les États-Unis augmentent de 40,2 %, sur une base faible, et celles vers l’Union européenne de 24,6 %.`,
+    sources: [
+      { name: 'The Washington Post', url: 'https://www.washingtonpost.com/business/2026/12/07/china-trade-data-surplus-november/705b843c-f2b5-11f1-86fa-1c77a3d526b5_story.html' },
+      { name: 'U.S. News', url: 'https://www.usnews.com/news/business/articles/2026-12-07/chinas-trade-surplus-edges-closer-to-last-years-record-as-november-exports-soar' },
+      { name: 'Global Times', url: 'https://www.globaltimes.cn/page/202612/1375837.shtml' },
+    ],
+  },
+  {
     id: 'press-2026-12-07-actions',
     date: '2026-12-07',
     section: 'Marchés',
