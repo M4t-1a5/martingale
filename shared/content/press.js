@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-09-fed',
+    date: '2026-12-09',
+    section: 'Banques centrales',
+    title: 'La Fed relève ses taux et prévoit deux hausses en 2027',
+    text: `La Réserve fédérale a relevé mercredi ses taux d’un quart de point, à 4 %-4,25 %, sa deuxième hausse de l’année, jugeant que « l’inflation reste élevée ». Le point médian des projections place désormais les taux fin 2027 à 4,625 %, contre 4,1 % en septembre, soit deux hausses supplémentaires. Kevin Warsh, qui ne soumet pas de projection, a estimé qu’une politique plus restrictive « devrait tempérer la prise de risque des investisseurs ». Les sources divergent sur l’unanimité du vote.`,
+    sources: [
+      { name: 'CNBC', url: 'https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html' },
+      { name: 'Bloomberg', url: 'https://www.bloomberg.com/news/articles/2026-12-09/the-fed-s-new-dot-plot-after-its-december-meeting-chart' },
+      { name: 'Benzinga', url: 'https://www.benzinga.com/markets/equities/26/12/64020352/fed-chair-warsh-says-tighter-policy-should-temper-investor-risk-taking-plus-5-more-takeaways-for-stock-investors' },
+    ],
+  },
+  {
+    id: 'press-2026-12-09-wall-street',
+    date: '2026-12-09',
+    section: 'Marchés',
+    title: 'Wall Street efface ses pertes après la Fed',
+    text: `Après avoir perdu jusqu’à 1,4 % pendant la conférence de presse de Kevin Warsh, le S&P 500 a fini quasi inchangé mercredi (+0,01 %), à 7 258,07 points. Le Nasdaq a gagné 0,16 %, à 24 063,38 points, et le Dow Jones a cédé 0,01 %, à 50 735,17 points, après avoir abandonné près de 600 points en séance. Le rebond de fin de séance a accompagné une détente des rendements du Trésor. Micron a bondi de plus de 11 %.`,
+    sources: [
+      { name: 'CNBC', url: 'https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html' },
+      { name: 'Investrade', url: 'https://investrade.com/market-review-december-09-2026/' },
+      { name: 'Swingfolio', url: 'https://swingfolio.com/daily/us/2026-12-09/afternoon' },
+    ],
+  },
+  {
+    id: 'press-2026-12-09-europe',
+    date: '2026-12-09',
+    section: 'Marchés',
+    title: 'Le CAC 40 rebondit avant la Fed, Nexans s’effondre',
+    text: `Le CAC 40 a gagné 0,79 % mercredi, à 8 375,78 points, sans parvenir à se maintenir au-dessus de 8 400 points, rompant une série de trois séances de baisse. Le Stoxx 600 a progressé d’environ 0,5 % (0,48 % ou 0,51 % selon les sources) et le DAX de 0,94 %. Nexans a chuté de plus de 20 % après l’annonce du rachat du fabricant de conducteurs électriques Viakable pour une valeur d’entreprise de 4,4 milliards de dollars.`,
+    sources: [
+      { name: 'BFM Bourse', url: 'https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-avant-une-decision-largement-anticipee-de-la-fed-sur-ses-taux-le-cac-40-progresse-1175264.html' },
+      { name: 'Boursorama', url: 'https://www.boursorama.com/bourse/actualites/l-europe-boursiere-releve-la-tete-nexans-boit-la-tasse-50d0a451aa5956d62241ed7ea605b5aa' },
+      { name: 'MLQ', url: 'https://mlq.ai/news/melrose-closes-up-22-on-bid-nexans-down-20-as-europe-gains-before-fed/' },
+    ],
+  },
+  {
     id: 'press-2026-12-08-europe',
     date: '2026-12-08',
     section: 'Marchés',
