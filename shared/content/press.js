@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-10-wall-street',
+    date: '2026-12-10',
+    section: 'Marchés',
+    title: 'Wall Street chute de 3 % sur les craintes autour de l’IA',
+    text: `Le S&P 500 a perdu 2,91 % jeudi, à 7 046,57 points, et revient à près de 10 % sous son record. Le Dow Jones a cédé 1 586,58 points (−3,1 %), à 49 148,59, et le Nasdaq 3,03 %, à 23 334,34. Près de 95 % des valeurs du S&P 500 ont reculé. Le déclencheur : Nscale a suspendu, faute de financement, la construction d’un centre de données destiné à Anthropic, ravivant les doutes sur le financement des infrastructures d’IA. Nvidia a perdu environ 5,5 %.`,
+    sources: [
+      { name: 'AP (The Telegraph)', url: 'https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-thursday-22575175.php' },
+      { name: 'MarketScreener', url: 'https://www.marketscreener.com/news/neocloud-stocks-fall-as-nscale-data-center-delay-fuels-ai-financing-worries-ce7850d8db8af327' },
+      { name: 'BBN Times', url: 'https://www.bbntimes.com/technology/nasdaq-tumbles-3-03-to-23-334-34-as-nvidia-slides-and-the-nscale-pause-rattles-the-ai-trade' },
+    ],
+  },
+  {
+    id: 'press-2026-12-10-inflation',
+    date: '2026-12-10',
+    section: 'Macro',
+    title: 'Inflation américaine stable à 3,7 %, le sous-jacent remonte',
+    text: `Les prix à la consommation américains ont baissé de 0,1 % en novembre, tirés par l’essence (−8,6 %), et l’inflation sur un an reste à 3,7 %, conforme au consensus. Hors alimentation et énergie, les prix ont progressé de 0,2 % sur le mois et l’inflation sous-jacente atteint 2,9 % sur un an, contre 2,6 % en septembre, en partie par effet de base lié au faible relevé de novembre 2025, perturbé par la fermeture des administrations fédérales.`,
+    sources: [
+      { name: 'CNBC', url: 'https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html' },
+      { name: 'StockTitan', url: 'https://www.stocktitan.net/articles/november-2026-cpi-inflation-report' },
+      { name: 'FXStreet', url: 'https://www.fxstreet.com/analysis/beyond-the-cpi-the-complete-inflation-story-november-2026-202612102331' },
+    ],
+  },
+  {
+    id: 'press-2026-12-10-europe',
+    date: '2026-12-10',
+    section: 'Marchés',
+    title: 'Le CAC 40 recule de 1,4 % au lendemain de la Fed',
+    text: `Le CAC 40 a cédé 1,37 % jeudi, à 8 260,81 points, entraîné par l’ouverture en baisse de Wall Street et le retour des craintes sur l’intelligence artificielle, au lendemain de la hausse de taux de la Fed. Le Stoxx 600 a reculé d’environ 1,3 % (1,25 % selon Longbridge), vers 647 points. Métropole Télévision, qui s’envolait de près de 10 % à l’ouverture sur l’annonce d’un rapprochement avec TF1, a fini la séance à l’équilibre.`,
+    sources: [
+      { name: 'BFM Bourse', url: 'https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-plombe-par-wall-street-et-les-craintes-sur-l-ia-le-cac-40-recule-de-14-1175408.html' },
+      { name: 'Moneyvox', url: 'https://www.moneyvox.fr/bourse/actualites/111667/recul-du-cac-40-fusion-tf1-m6-le-journal-de-la-bourse-du-jeudi-10-decembre-2026' },
+      { name: 'Longbridge', url: 'https://longbridge.com/en/news/308379268' },
+    ],
+  },
+  {
     id: 'press-2026-12-09-fed',
     date: '2026-12-09',
     section: 'Banques centrales',
