@@ -5,6 +5,41 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-11-wall-street',
+    date: '2026-12-11',
+    section: 'Marchés',
+    title: 'Le Nasdaq rebondit de 1,1 %, la semaine reste dans le rouge',
+    text: `Au lendemain de sa pire séance de l’année, Wall Street a fini en ordre dispersé vendredi. Le Nasdaq a repris 1,1 %, à 23 587,96 points, et le S&P 500 0,3 %, à 7 066,17, tandis que le Dow Jones a cédé 154,71 points (−0,3 %), à 48 993,88. Les compagnies aériennes ont mené la hausse, portées par la chute du pétrole, et les rendements du Trésor se sont détendus. Sur la semaine, le S&P 500 perd environ 3,2 % et le Dow Jones 3,5 %.`,
+    sources: [
+      { name: 'AP (The Telegraph)', url: 'https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-friday-12-11-2026-22576930.php' },
+      { name: 'AP (Houston Chronicle)', url: 'https://www.chron.com/business/article/how-major-us-stock-indexes-fared-friday-12-11-2026-22576930.php' },
+    ],
+  },
+  {
+    id: 'press-2026-12-11-petrole',
+    date: '2026-12-11',
+    section: 'Matières premières',
+    title: 'Le pétrole au plus bas depuis août',
+    text: `Le Brent a reculé d’environ 5 % vendredi, vers 85 à 86 dollars le baril selon l’heure de cotation, son plus bas niveau depuis août ; le WTI est passé sous 78 dollars. Les sources divergent sur l’ampleur exacte du repli, de 4,6 % à près de 6 % en séance. Le marché a parié sur une désescalade avec l’Iran après un vote de la Chambre des représentants visant à limiter l’action militaire américaine, alors même que l’AIE a revu en baisse ses prévisions d’offre pour 2027.`,
+    sources: [
+      { name: 'Trading Economics', url: 'https://tradingeconomics.com/commodity/brent-crude-oil' },
+      { name: 'XTB', url: 'https://www.xtb.com/fr/analyses-marches/cours-du-petrole-brent-recule-86-usd-escalade-s-eloigne' },
+      { name: 'Quartz', url: 'https://fr.qz.com/oil-prices-fall-brent-85-middle-east-tensions-121126' },
+    ],
+  },
+  {
+    id: 'press-2026-12-11-europe',
+    date: '2026-12-11',
+    section: 'Marchés',
+    title: 'Les pétrolières pèsent sur Paris, qui finit la semaine en baisse',
+    text: `Le CAC 40 a cédé 0,37 % vendredi, à 8 230,29 points, et recule de 1,4 % sur la semaine selon Boursorama (1,6 % selon Zonebourse). TotalEnergies a signé la pire performance de l’indice, avec un repli d’environ 4,5 %, dans le sillage de la chute du pétrole. Le Stoxx 600 a perdu entre 0,6 % et 0,7 % selon les sources, vers 643 points, et environ 2 % sur la semaine, sa première baisse hebdomadaire en trois semaines, sur fond de craintes autour du financement de l’IA.`,
+    sources: [
+      { name: 'Boursorama', url: 'https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-forte-baisse-des-prix-du-petrole-d5eb5770c766f932c53ab8e8095a9b76' },
+      { name: 'Zonebourse', url: 'https://ch.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-termine-a-nouveau-en-repli-vendredi-et-perd-1-6-sur-la-semaine-ce7850d9d98af327' },
+      { name: 'MLQ', url: 'https://mlq.ai/news/european-stocks-fall-07-and-post-a-2-weekly-loss-as-bp-and-shell-sink/' },
+    ],
+  },
+  {
     id: 'press-2026-12-10-wall-street',
     date: '2026-12-10',
     section: 'Marchés',
