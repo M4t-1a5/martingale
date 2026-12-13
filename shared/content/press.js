@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-12-banques-centrales',
+    date: '2026-12-12',
+    section: 'Banques centrales',
+    title: 'BCE, Banque d’Angleterre et BoJ attendues en hausse cette semaine',
+    text: `Trois banques centrales se prononcent cette semaine, toutes attendues en hausse. Jeudi 17 décembre, les 73 économistes interrogés par Reuters anticipent unanimement un relèvement de 25 points de base du taux de dépôt de la BCE, à 2,75 %. Le même jour, la Banque d’Angleterre porterait son taux de 4,00 % à 4,25 %, même si Barclays table sur un statu quo. Vendredi, la Banque du Japon relèverait le sien d’un quart de point, à 1,5 %.`,
+    sources: [
+      { name: 'We Are Savers', url: 'https://wearesavers.com/world/2026/12/12/ecb-rate-decision-december-2026-hike-expected' },
+      { name: 'MLQ', url: 'https://mlq.ai/news/week-ahead-oracle-micron-us-retail-sales-and-three-rate-decisions/' },
+      { name: 'Barclays', url: 'https://www.ib.barclays/our-insights/weekly-insights.html' },
+    ],
+  },
+  {
+    id: 'press-2026-12-11-treasuries',
+    date: '2026-12-11',
+    section: 'Taux',
+    title: 'Le dix ans américain repasse sous 4,9 %',
+    text: `Les Treasuries ont aligné une semaine de hausse malgré le relèvement de taux de la Fed mercredi. Le rendement à dix ans a fini vendredi entre 4,88 % et 4,90 % selon les sources, contre environ 5,02 % une semaine plus tôt, soit un repli de 10 à 14 points de base selon les relevés. La chute du pétrole et des signes de refroidissement du marché du travail ont tempéré les paris sur de nouvelles hausses ; l’essentiel du recul viendrait de la baisse de l’inflation anticipée.`,
+    sources: [
+      { name: 'Lance Roberts (Bull Bear Report)', url: 'https://lanceroberts.substack.com/p/bull-bear-report-week-of-december-aa5' },
+      { name: 'Tilt Macro', url: 'https://tiltmacro.substack.com/p/the-navigators-brief-12-12-2026' },
+      { name: 'Stocktwits', url: 'https://stocktwits.com/news-articles/markets/equity/the-weekly-spread-oil-slide-and-ai-jitters-fuel-us-bond-rally-dollar-extends-longest-streak-since-2024/cN5pyUpR9z2' },
+    ],
+  },
+  {
+    id: 'press-2026-12-11-vix',
+    date: '2026-12-11',
+    section: 'Volatilité',
+    title: 'Le VIX reflue de 11 % mais finit la semaine en hausse',
+    text: `L’indice de volatilité VIX a reculé d’environ 11 % vendredi, à 23,25 points (23,29 selon une autre source), après avoir bondi à 26,23 jeudi lors de la chute de Wall Street. En séance, il a oscillé entre 22,68 et 27,95. La détente des actions a réduit la demande de protections. Sur la semaine, l’indice gagne environ 7 % : il avait clôturé à 21,7 le vendredi précédent, selon Cboe.`,
+    sources: [
+      { name: 'Nacionale', url: 'https://www.nacionale.com/en/articles/why-did-cboe-volatility-index-fall-today-vix-down-11-percent-friday-december-11' },
+      { name: 'AD HOC NEWS', url: 'https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-friday-at-23-29-down-11-21-prozent-as-oil-eases/70666719' },
+      { name: 'Cboe', url: 'https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/' },
+    ],
+  },
+  {
     id: 'press-2026-12-11-wall-street',
     date: '2026-12-11',
     section: 'Marchés',
