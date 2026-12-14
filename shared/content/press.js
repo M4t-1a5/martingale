@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-14-tankan',
+    date: '2026-12-14',
+    section: 'Macro',
+    title: 'Tankan : le moral des industriels japonais au plus haut depuis 1991',
+    text: `L’indice de confiance des grands industriels du Tankan, l’enquête trimestrielle de la Banque du Japon publiée lundi, est passé de +24 à +27, au-dessus du consensus de +26 et à son plus haut depuis 1991. Celui des grands groupes non manufacturiers gagne un point, à +36. Les entreprises anticipent toutefois un repli d’ici mars, à +23 dans l’industrie. Le résultat conforte la hausse de taux de la BoJ attendue vendredi, de 1,25 % à 1,5 %.`,
+    sources: [
+      { name: 'Reuters (US News)', url: 'https://money.usnews.com/investing/news/articles/2026-12-13/japan-business-mood-improves-boj-tankan-shows' },
+      { name: 'ActionForex', url: 'https://www.actionforex.com/live-comments/664027-japan-tankan-hits-35-year-manufacturing-high-as-loose-financial-conditions-support-boj-hikes/' },
+      { name: 'Investing.com', url: 'https://uk.investing.com/economic-calendar/tankan-large-manufacturers-index-279' },
+    ],
+  },
+  {
+    id: 'press-2026-12-14-asie',
+    date: '2026-12-14',
+    section: 'Marchés',
+    title: 'Tokyo et Séoul rebondissent avec les valeurs des semi-conducteurs',
+    text: `Les Bourses asiatiques ont ouvert la semaine en hausse lundi, portées par le rebond des fabricants de puces après la déroute de la semaine passée et par la détente du pétrole. Le Nikkei 225 a gagné entre 2,1 % et 2,3 % selon les relevés, autour de 58 770 points, soutenu par le Tankan. Le Kospi a pris environ 2 %, vers 5 160 points, avec SK Hynix et Samsung, tandis que le Hang Seng n’a avancé que de 0,4 %.`,
+    sources: [
+      { name: 'AP (News4Jax)', url: 'https://www.news4jax.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/' },
+      { name: 'investingLive', url: 'https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/' },
+      { name: 'The Edge', url: 'https://edgeconsultancykw.com/asia-market-wrap-14-december-2026/' },
+    ],
+  },
+  {
+    id: 'press-2026-12-12-shutdown',
+    date: '2026-12-12',
+    section: 'Macro',
+    title: 'Washington évite la paralysie budgétaire jusqu’en mars',
+    text: `Le gouvernement fédéral américain échappe au shutdown. Le Sénat a adopté vendredi soir, peu avant l’échéance de minuit, par 82 voix contre 14, une loi de financement provisoire votée mercredi par la Chambre (344 contre 74), et Donald Trump l’a promulguée samedi. Le texte reconduit l’essentiel des crédits à leur niveau actuel jusqu’au 19 mars. Faute d’accord sur la guerre avec l’Iran, il n’inclut pas le financement militaire supplémentaire réclamé par la Maison-Blanche.`,
+    sources: [
+      { name: 'NPR', url: 'https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote' },
+      { name: 'CBS News', url: 'https://www.cbsnews.com/news/government-shutdown-senate-house/' },
+      { name: 'Government Executive', url: 'https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/' },
+    ],
+  },
+  {
     id: 'press-2026-12-12-banques-centrales',
     date: '2026-12-12',
     section: 'Banques centrales',
