@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-15-chine',
+    date: '2026-12-15',
+    section: 'Macro',
+    title: 'Chine : production industrielle et ventes au détail sous les attentes',
+    text: `Les chiffres de novembre publiés mardi par Pékin déçoivent. La production industrielle a ralenti à 4,6 % sur un an, après 4,8 % en octobre, contre 5 % attendus par le consensus Reuters. Les ventes au détail n’ont progressé que de 0,5 %, à peine mieux que les 0,4 % d’octobre et sous les 0,7 % prévus. Sur onze mois, l’investissement en capital fixe recule de 8,9 %, une baisse plus marquée qu’anticipé (8,3 %).`,
+    sources: [
+      { name: 'Reuters (Investing.com)', url: 'https://www.investing.com/news/economy-news/chinas-factory-output-slows-in-november-retail-sales-pick-up-slightly-5086103' },
+      { name: 'The Standard', url: 'https://www.thestandard.com.hk/finance/article/351390/Chinas-factory-output-slows-in-November-retail-sales-pick-up-slightly' },
+      { name: 'KFGO', url: 'https://kfgo.com/2026/12/14/chinas-factory-output-slows-in-november-retail-sales-pick-up-slightly/' },
+    ],
+  },
+  {
+    id: 'press-2026-12-14-correction',
+    date: '2026-12-14',
+    section: 'Marchés',
+    title: 'Le S&P 500 retombe en correction',
+    text: `Wall Street a effacé lundi une hausse matinale proche de 1 %. Le S&P 500 a clôturé en repli de 1,15 %, à 6 984,58 points, le Dow Jones a cédé 494 points et le Nasdaq 1,18 %. Les semi-conducteurs, les grandes valeurs technologiques et les banques ont reculé, sur fond de doutes sur le financement de l’IA et de crainte de nouvelles hausses de taux. Le S&P 500 se retrouve 10,7 % sous son record de clôture du 6 octobre (7 818,93).`,
+    sources: [
+      { name: 'CEO Economy', url: 'https://ceoeconomy.com/article/nyse-market-close-2026-12-14' },
+      { name: 'Portfolio Terminal', url: 'https://portfolio-terminal.com/markets/stock-market-close/december-14-2026' },
+      { name: 'Swingfolio', url: 'https://swingfolio.com/daily/us/2026-12-14/afternoon' },
+    ],
+  },
+  {
+    id: 'press-2026-12-14-stellantis',
+    date: '2026-12-14',
+    section: 'Marchés',
+    title: 'Paris recule légèrement, Stellantis au plus bas historique',
+    text: `Le CAC 40 a terminé lundi en baisse de 0,17 %, à 8 216,08 points, rattrapé en fin de séance par le repli de Wall Street, à trois jours de la BCE. Stellantis a chuté de 5,82 %, à 2,921 euros, sa plus basse clôture depuis la création du groupe en 2021, après des informations de presse sur des arrêts temporaires d’usines en Amérique du Nord au premier trimestre. Sa capitalisation tombe à environ 8,5 milliards d’euros.`,
+    sources: [
+      { name: 'AD HOC NEWS', url: 'https://www.ad-hoc-news.de/boerse/news/marktberichte/cac-40-closes-0-17-prozent-lower-as-wall-street-turns-red/70672030' },
+      { name: 'Économie Matin', url: 'https://www.economiematin.fr/stellantis-bourse-capitalisation-record-bas-decembre-2026' },
+      { name: 'Zonebourse', url: 'https://ch.zonebourse.com/actualite-bourse/les-actions-de-stellantis-passent-sous-les-3-euros-au-plus-bas-depuis-la-creation-du-constructeur-a-ce7850dada8af222' },
+    ],
+  },
+  {
     id: 'press-2026-12-14-tankan',
     date: '2026-12-14',
     section: 'Macro',
