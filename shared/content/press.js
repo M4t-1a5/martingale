@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-15-wall-street',
+    date: '2026-12-15',
+    section: 'Marchés',
+    title: 'Le Dow Jones efface ses gains de l’année',
+    text: `Wall Street a de nouveau reculé mardi, les onze secteurs du S&P 500 finissant dans le rouge. L’indice a cédé 1,3 %, à 6 893,46 points, et le Nasdaq 0,9 %, à 23 106,43. Le Dow Jones a perdu 786,04 points (−1,6 %), à 47 713,51 : cinquième baisse d’affilée, qui le ramène sous sa clôture de fin 2025. Nvidia a pesé, tandis qu’Oracle bondissait d’environ 10 % après ses résultats. Le VIX est monté à 25,40.`,
+    sources: [
+      { name: 'AP (Seattle Times)', url: 'https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-tuesday-12-15-2026/' },
+      { name: 'Swingfolio', url: 'https://swingfolio.com/daily/us/2026-12-15/afternoon' },
+      { name: 'Eurasia Business News', url: 'https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/' },
+    ],
+  },
+  {
+    id: 'press-2026-12-15-cac-40',
+    date: '2026-12-15',
+    section: 'Marchés',
+    title: 'Le CAC 40 aligne une quatrième baisse avant la BCE',
+    text: `La Bourse de Paris a reculé de 1,12 % mardi, à 8 124,02 points, sa quatrième séance de baisse d’affilée, soit environ 3 % de perte sur la période. Les valeurs du luxe ont souffert après des statistiques chinoises décevantes : LVMH a cédé 2,7 %, Kering 2,4 % et Hermès 2,1 %. TotalEnergies a perdu 2,75 % avec le repli du pétrole. Les doutes sur la rentabilité des dépenses en IA persistent, à deux jours de la décision de la BCE.`,
+    sources: [
+      { name: 'BFM Bourse', url: 'https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-plombe-par-le-recul-des-valeurs-du-luxe-et-de-totalenergies-le-cac-40-termine-en-repli-de-11-1175685.html' },
+      { name: 'Option Finance', url: 'https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-15-le-cac-40-aligne-quatre-baisses-la-bce-concentre-les-regards.html' },
+      { name: 'Boursorama', url: 'https://www.boursorama.com/bourse/actualites/le-cac-40-aligne-quatre-baisses-la-bce-concentre-les-regards-d230fb3f996e4b588175036000cb5fa5' },
+    ],
+  },
+  {
+    id: 'press-2026-12-15-prix-production',
+    date: '2026-12-15',
+    section: 'Macro',
+    title: 'États-Unis : les prix à la production reculent, le sous-jacent accélère',
+    text: `L’indice des prix à la production américain de novembre, publié mardi, a reculé de 0,1 % sur un mois, contre −0,2 % attendu, porté par la chute de 15,6 % de l’essence. Sur un an, la hausse ralentit à 5,7 %, après 6,3 % en octobre (chiffre révisé). Hors alimentation et énergie, les prix ont en revanche progressé de 0,4 %, le double du consensus, et de 4,9 % sur un an, ravivant les craintes d’une nouvelle hausse de taux de la Fed.`,
+    sources: [
+      { name: 'CNBC', url: 'https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html' },
+      { name: 'Reuters (Boursorama)', url: 'https://www.boursorama.com/bourse/actualites/usa-les-prix-a-la-production-reculent-moins-que-prevu-en-novembre-e6c07cc9402ac1e76a9b0d2309fe32d5' },
+      { name: 'Axios', url: 'https://www.axios.com/2026/12/15/inflation-energy-producer-price-november-2026' },
+    ],
+  },
+  {
     id: 'press-2026-12-15-chine',
     date: '2026-12-15',
     section: 'Macro',
