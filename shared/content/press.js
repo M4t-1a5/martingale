@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-16-wall-street',
+    date: '2026-12-16',
+    section: 'Marchés',
+    title: 'Les fabricants de puces font rebondir Wall Street',
+    text: `Wall Street a signé mercredi sa meilleure séance depuis le lendemain de Thanksgiving. Le S&P 500 a gagné 1,2 %, à 6 974,08 points, le Nasdaq 1,5 %, à 23 448,50, et le Dow Jones 202,91 points (+0,4 %), à 47 916,42, mettant fin à cinq baisses d’affilée. AMD a bondi d’environ 9 % et Micron de près de 8 %, après des propos de Xi Jinping selon lesquels Donald Trump serait prêt à exporter davantage de puces vers la Chine. Sur la semaine, le S&P 500 reste en repli d’environ 1,3 %.`,
+    sources: [
+      { name: 'AP (The Telegraph)', url: 'https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-wednesday-22584712.php' },
+      { name: 'BNN Bloomberg (AP)', url: 'https://www.bnnbloomberg.ca/markets/2026/12/16/world-stocks-fall-after-losses-in-major-technology-stocks-deepen-on-wall-street/' },
+      { name: 'The Motley Fool', url: 'https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/' },
+    ],
+  },
+  {
+    id: 'press-2026-12-16-cac-40',
+    date: '2026-12-16',
+    section: 'Marchés',
+    title: 'Le CAC 40 frôle les 8 000 points à la veille de la BCE',
+    text: `La Bourse de Paris a cédé 1,37 % mercredi, à 8 012,95 points, sa cinquième baisse consécutive. Le Dax a reculé dans les mêmes proportions et le Footsie de 1,02 %. En cause, l’indice PMI composite flash de la zone euro, tombé à 51,3 en décembre contre 51,9 en novembre, au plus bas depuis six mois, tandis que l’activité du secteur privé français s’est contractée pour le troisième mois d’affilée. Les marchés anticipent jeudi une hausse de 25 points de base des taux de la BCE.`,
+    sources: [
+      { name: 'AFP (Boursorama)', url: 'https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-recule-nettement-entre-ralentissement-economique-et-bce-413847429fcce6e28d643112e274838d' },
+      { name: 'BFM Bourse', url: 'https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-febrile-avant-la-derniere-reunion-monetaire-de-la-bce-de-2026-le-cac-40-s-enfonce-en-direction-des-8000-points-1175784.html' },
+      { name: 'Investing.com', url: 'https://fr.investing.com/news/economic-indicators/le-pmi-de-la-zone-euro-atteint-un-plus-bas-de-6-mois-a-513-en-decembre-93CH-3737988' },
+    ],
+  },
+  {
+    id: 'press-2026-12-16-ventes-detail',
+    date: '2026-12-16',
+    section: 'Macro',
+    title: 'États-Unis : ventes au détail stables, la consommation sous-jacente résiste',
+    text: `Les ventes au détail américaines de novembre, publiées mercredi, sont restées stables sur un mois, à 748,7 milliards de dollars, conformément au consensus, après une hausse révisée à 0,3 % en octobre. La chute de 5,3 % des recettes des stations-service, liée au repli des prix à la pompe, masque la vigueur du reste : hors essence, les ventes progressent de 0,5 %. Le « groupe de contrôle », retenu pour le calcul du PIB, gagne 0,7 %, contre 0,4 % attendu. Sur un an, les ventes augmentent de 6,2 %.`,
+    sources: [
+      { name: 'Reuters (Investing.com)', url: 'https://www.investing.com/news/economic-indicators/us-retail-sales-unchanged-in-november-as-expected-5090182' },
+      { name: 'Quartz', url: 'https://qz.com/us-retail-sales-flat-november-gas-prices-holiday-121626' },
+      { name: 'Market Chameleon', url: 'https://marketchameleon.com/articles/b/2026/12/16/retail-sales-november-2026' },
+    ],
+  },
+  {
     id: 'press-2026-12-15-wall-street',
     date: '2026-12-15',
     section: 'Marchés',
