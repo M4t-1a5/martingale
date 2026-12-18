@@ -5,6 +5,41 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-17-wall-street',
+    date: '2026-12-17',
+    section: 'Marchés',
+    title: 'Wall Street s’envole, portée par Nvidia',
+    text: `Wall Street a signé jeudi l’une de ses plus fortes séances de l’année. Le S&P 500 a bondi de 3,19 %, à 7 196,60 points, sa deuxième plus forte hausse quotidienne de 2026, et le Nasdaq de 4,14 %, à 24 420,18. Le Dow Jones a gagné 1 057,37 points (+2,21 %), à 48 973,79. Nvidia a pris environ 12 % après avoir été défendue devant le Sénat par le secrétaire au Commerce, Howard Lutnick. Les trois grands indices repassent en hausse sur l’année.`,
+    sources: [
+      { name: 'CNBC', url: 'https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html' },
+      { name: 'US News America', url: 'https://usnewsamerica.com/dow-jumps-1057-points-and-nasdaq-rises-4-14-percent-as-nvidia-leads-chip-rally/' },
+    ],
+  },
+  {
+    id: 'press-2026-12-17-bce',
+    date: '2026-12-17',
+    section: 'Banques centrales',
+    title: 'La BCE relève son taux de dépôt à 2,75 %',
+    text: `La BCE a relevé jeudi ses trois taux directeurs de 25 points de base, sa troisième hausse depuis juin : le taux de dépôt passera de 2,50 % à 2,75 % le 23 décembre. Les services de l’Eurosystème prévoient désormais une inflation de 3,1 % en 2026 comme en 2027, contre 2,5 % attendus en septembre pour 2027, puis 2,3 % en 2028 et 2,0 % en 2029. Christine Lagarde ne s’est engagée sur aucune hausse supplémentaire. Le CAC 40 a gagné 0,77 %, à 8 074,45 points.`,
+    sources: [
+      { name: 'BCE', url: 'https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html' },
+      { name: 'Stock Analysis', url: 'https://stockanalysis.com/news/ecb-raises-rates-december-2026/' },
+      { name: 'BFM Bourse', url: 'https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-relance-par-l-euphorie-a-wall-street-le-cac-40-brise-sa-spirale-baissiere-1175894.html' },
+    ],
+  },
+  {
+    id: 'press-2026-12-17-banque-angleterre',
+    date: '2026-12-17',
+    section: 'Banques centrales',
+    title: 'La Banque d’Angleterre surprend par un statu quo',
+    text: `Surprise à Londres : la Banque d’Angleterre a maintenu jeudi son taux directeur à 4 %, par cinq voix contre quatre, les quatre autres membres du comité ayant voté pour une hausse à 4,25 %. Les marchés attribuaient environ 80 % de chances à un relèvement, après celui de novembre, de 3,75 % à 4 %. L’inflation britannique, à 3,6 %, devrait monter vers 4 % d’ici la mi-2027 sous l’effet des prix de l’énergie. La prochaine décision est attendue le 4 février 2027.`,
+    sources: [
+      { name: 'Banque d’Angleterre', url: 'https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026' },
+      { name: 'Stock Analysis', url: 'https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/' },
+      { name: 'Newshub', url: 'https://www.newshub.co.uk/economy/2026/12/17/bank-of-england-holds-rates-at-4-by-a-single-vote/' },
+    ],
+  },
+  {
     id: 'press-2026-12-16-wall-street',
     date: '2026-12-16',
     section: 'Marchés',
