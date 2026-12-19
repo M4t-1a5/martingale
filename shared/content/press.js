@@ -5,6 +5,41 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-18-wall-street',
+    date: '2026-12-18',
+    section: 'Marchés',
+    title: 'Troisième séance de hausse à Wall Street, Micron recule',
+    text: `Wall Street a aligné vendredi une troisième séance de hausse. Le S&P 500 a gagné 1,46 %, à 7 301,33 points, le Nasdaq 1,92 %, à 24 888,18, et le Dow Jones 600,84 points (+1,23 %), à 49 574,63. Sur la semaine, le S&P 500 progresse de 3,33 %. Micron a pourtant chuté de 6,2 % malgré des résultats supérieurs aux attentes, sa prévision évoquant les contrôles américains à l’exportation et la faiblesse de la Chine. Les clôtures du Nasdaq et du Dow diffèrent légèrement selon les sources.`,
+    sources: [
+      { name: 'Yahoo Finance', url: 'https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html' },
+      { name: 'WNCY (Reuters)', url: 'https://wncy.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/' },
+      { name: 'Stock Titan', url: 'https://www.stocktitan.net/articles/stock-market-today-live-december-18-2026' },
+    ],
+  },
+  {
+    id: 'press-2026-12-18-cac-40',
+    date: '2026-12-18',
+    section: 'Marchés',
+    title: 'Le CAC 40 repasse au-dessus des 8 100 points',
+    text: `La Bourse de Paris a gagné 0,99 % vendredi, à 8 154,31 points, après une hausse de 0,77 % la veille. La séance a été portée par la technologie et les financières : Capgemini a pris 3,81 %, à 127,90 euros, et Dassault Systèmes 2,09 %. Ces deux séances de hausse ne compensent pas les trois baisses de lundi à mercredi : sur la semaine, le CAC 40 cède 0,92 %, quand le Stoxx 600 grappille 0,11 %.`,
+    sources: [
+      { name: 'BFM Bourse', url: 'https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-fin-de-semaine-positive-pour-le-cac-40-qui-repasse-au-dessus-des-8100-points-1175974.html' },
+      { name: 'Moneyvox', url: 'https://www.moneyvox.fr/bourse/actualites/111811/semaine-nulle-pour-le-cac-40-societe-generale-s-envole-le-journal-de-la-bourse-du-vendredi-18-decembre' },
+      { name: 'France 24 (AFP)', url: 'https://www.france24.com/fr/info-en-continu/20261218-la-bourse-de-paris-termine-en-petite-hausse' },
+    ],
+  },
+  {
+    id: 'press-2026-12-18-banque-japon',
+    date: '2026-12-18',
+    section: 'Banques centrales',
+    title: 'La Banque du Japon porte son taux à 1,5 %',
+    text: `La Banque du Japon a relevé vendredi son taux directeur de 25 points de base, de 1,25 % à 1,50 %, son plus haut niveau depuis 1995, avec effet au 21 décembre. C’est sa troisième hausse de 2026. La décision a été prise par sept voix contre deux, Asada et Sato ayant voté pour le statu quo. La BoJ juge que la hausse des prix entre entreprises se diffuse « clairement » aux prix à la consommation et dit vouloir poursuivre le resserrement si ses prévisions se confirment.`,
+    sources: [
+      { name: 'UPI', url: 'https://www.upi.com/Top_News/World-News/2026/12/18/japan-Bank-of-Japan-interest-rates/1411797623571/' },
+      { name: 'Stock Analysis', url: 'https://stockanalysis.com/news/boj-raises-rates-december-2026/' },
+    ],
+  },
+  {
     id: 'press-2026-12-17-wall-street',
     date: '2026-12-17',
     section: 'Marchés',
