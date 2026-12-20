@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-18-echeance-options',
+    date: '2026-12-18',
+    section: 'Structure de marché',
+    title: 'Échéance d’options record de 7 600 milliards de dollars',
+    text: `Vendredi 18 décembre, troisième vendredi du mois, a concentré la plus grosse échéance trimestrielle d’options de l’histoire : environ 7 600 milliards de dollars de notionnel, selon des calculs attribués à Citigroup. D’après Wells Fargo, elle représentait plus de 30 % de l’intérêt ouvert sur les options du S&P 500 et plus de 40 % du gamma brut. Le rééquilibrage trimestriel des indices S&P coïncide avec l’échéance ; les sources divergent sur sa date d’effet, à la clôture de vendredi ou à l’ouverture de lundi.`,
+    sources: [
+      { name: 'Yahoo Finance', url: 'https://finance.yahoo.com/markets/options/articles/wall-street-faces-record-7-144200154.html' },
+      { name: 'Coinpaper', url: 'https://coinpaper.com/40733/stock-market-today-s-and-p-500-and-nasdaq-rise-ahead-of-7-6-trillion-triple-witching' },
+      { name: 'Prime Terminal', url: 'https://prime-terminal.com/news/2026/12/triple-witching-december-2026' },
+    ],
+  },
+  {
+    id: 'press-2026-12-18-taux-americains',
+    date: '2026-12-18',
+    section: 'Taux',
+    title: 'Le dix ans américain termine la semaine juste sous 5 %',
+    text: `Le rendement du Trésor américain à dix ans a fini vendredi à 4,98 %, quasi stable sur la séance (environ −1 point de base), mais en hausse d’environ 8 points de base sur la semaine. Le deux ans termine à 4,81 % et le trente ans à 5,37 %, soit un écart 2-10 ans d’environ 17 points de base. Le dix ans flirte avec le seuil de 5 % après la hausse de taux de la Fed du 9 décembre. Les clôtures exactes diffèrent d’un point de base selon les sources.`,
+    sources: [
+      { name: 'ETF Trends', url: 'https://www.etftrends.com/fixed-income-content-hub/treasury-yields-snapshot-december-18-2026/' },
+      { name: 'Bondstats', url: 'https://www.bondstats.org/daily/2026-12-18/' },
+      { name: 'Longbridge', url: 'https://longbridge.com/en/news/309227716' },
+    ],
+  },
+  {
+    id: 'press-2026-12-18-inflation-japon',
+    date: '2026-12-18',
+    section: 'Macro',
+    title: 'Japon : l’inflation sous-jacente accélère à 2,6 %',
+    text: `Au Japon, les prix à la consommation hors produits frais ont augmenté de 2,6 % sur un an en novembre, après 2,2 % en octobre, conformément au consensus. C’est le rythme le plus rapide depuis un an et le 63e mois consécutif de hausse. L’inflation globale passe de 2,3 % à 2,5 % ; hors produits frais et énergie, elle reste stable à 2,2 %, l’énergie expliquant l’essentiel de l’accélération. Les chiffres ont été publiés le jour où la Banque du Japon a porté son taux à 1,5 %.`,
+    sources: [
+      { name: 'Bastille Post (Xinhua)', url: 'https://www.bastillepost.com/global/article/6470582-japans-core-cpi-rise-2-6-pct-in-november-extending-inflation-streak-to-63-months' },
+      { name: 'Finwire', url: 'https://finwire.io/news/stock-markets-news/japan-november-core-cpi-rises-26-yy-as-expected-the-fastest-pace-in-a-year' },
+      { name: 'Trading Economics', url: 'https://tradingeconomics.com/japan/core-inflation-rate' },
+    ],
+  },
+  {
     id: 'press-2026-12-18-wall-street',
     date: '2026-12-18',
     section: 'Marchés',
