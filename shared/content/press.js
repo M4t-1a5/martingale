@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-21-anthropic-nasdaq-100',
+    date: '2026-12-21',
+    section: 'Structure de marché',
+    title: 'Anthropic entre dans le Nasdaq-100',
+    text: `Anthropic fait son entrée dans le Nasdaq-100 ce lundi 21 décembre, avant l’ouverture, en vertu des règles d’entrée accélérée qui permettent d’inclure une société nouvellement cotée après quinze séances seulement. L’opération coïncide avec la reconstitution annuelle de l’indice : General Motors, Hilton, Kimberly-Clark et Medline y entrent aussi, tandis que CoreWeave, Alnylam, DexCom, Microchip Technology et Old Dominion en sortent. JPMorgan estime à plus de 12 milliards de dollars les achats des fonds indiciels ; un flottant réduit devrait toutefois limiter le poids initial du titre.`,
+    sources: [
+      { name: 'CNBC', url: 'https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html' },
+      { name: 'Investing.com (Reuters)', url: 'https://www.investing.com/news/stock-market-news/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21-5083213' },
+      { name: 'Nasdaq', url: 'https://www.nasdaq.com/articles/anthropic-set-join-nasdaq-100-heres-what-it-means-stock' },
+    ],
+  },
+  {
+    id: 'press-2026-12-21-asie',
+    date: '2026-12-21',
+    section: 'Marchés',
+    title: 'L’Asie monte malgré les restrictions américaines sur les puces',
+    text: `Les Bourses asiatiques ont ouvert la semaine en hausse lundi, dans le sillage de Wall Street. En cours de séance, le Nikkei gagnait environ 1,3 %, au-dessus de 61 200 points, le Kospi 1,7 % à 1,8 % selon les sources et le Taiex près de 3 %. Les équipementiers japonais de semi-conducteurs ont en revanche reculé après l’adoption par le Sénat américain de textes durcissant le contrôle des exportations de puces : Kokusai Electric a cédé jusqu’à 6,6 % et Tokyo Electron jusqu’à 2,1 %.`,
+    sources: [
+      { name: 'Yahoo Finance (Investing.com)', url: 'https://finance.yahoo.com/markets/stocks/articles/asian-stocks-rise-ai-optimism-034204998.html' },
+      { name: 'Chip Dispatch', url: 'https://chipdispatch.com/articles/6-6-slide-japan-chip-gear-stocks-price-china-curbs' },
+      { name: 'Business Standard (Reuters)', url: 'https://business-standard.com/markets/news/asian-markets-edge-higher-but-inflation-nvidia-concerns-remain-a-risk-126122100048_1.html' },
+    ],
+  },
+  {
+    id: 'press-2026-12-21-fed-pce',
+    date: '2026-12-21',
+    section: 'Banques centrales',
+    title: 'Avant le PCE, les marchés misent sur une hausse de la Fed en janvier',
+    text: `Avant l’indice des prix PCE de novembre, publié mercredi 23 décembre, les marchés jugent très probable une hausse de taux de la Fed les 26 et 27 janvier : l’outil FedWatch du CME la créditait d’environ 84 % à 85 % selon les relevés, contre 80,4 % le 16 décembre. Le consensus attend une inflation PCE sous-jacente stable à 3,3 % sur un an (3,2 % selon FactSet) et un indice global ramené de 3,8 % à 3,7 %. Deutsche Bank anticipe deux hausses, en janvier et en mars.`,
+    sources: [
+      { name: 'investingLive', url: 'https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/' },
+      { name: 'FXStreet', url: 'https://www.fxstreet.com/news/federal-reserve-rate-hikes-seen-in-january-and-march-deutsche-bank-202612141804' },
+      { name: 'FXStreet', url: 'https://www.fxstreet.com/news/us-dollar-index-softens-below-10650-as-traders-await-us-pce-inflation-release-202612210258' },
+    ],
+  },
+  {
     id: 'press-2026-12-18-echeance-options',
     date: '2026-12-18',
     section: 'Structure de marché',
