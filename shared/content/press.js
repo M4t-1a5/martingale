@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-21-wall-street',
+    date: '2026-12-21',
+    section: 'Marchés',
+    title: 'Quatrième hausse d’affilée à Wall Street, General Motors bondit',
+    text: `Wall Street a prolongé son rebond lundi. Le S&P 500 a gagné 0,66 %, à 7 349,16 points, sa quatrième hausse consécutive ; le Nasdaq a pris 0,52 %, à 25 017,28, et le Dow Jones 225,20 points (+0,45 %), à 49 799,83. Alphabet et Meta ont mené la hausse. General Motors s’est envolé de 7,44 % pour son entrée dans le Nasdaq-100, dans un secteur automobile porté par une prévision de bénéfices de Goldman Sachs. Les clôtures diffèrent légèrement selon les sources.`,
+    sources: [
+      { name: 'CEO Economy', url: 'https://ceoeconomy.com/article/nyse-market-close-2026-12-21' },
+      { name: 'Swingfolio', url: 'https://swingfolio.com/daily/us/2026-12-21/afternoon' },
+      { name: 'Everhint', url: 'https://www.everhint.com/stock-market-news-december-21-2026-after-hours-last-9-hours-pacific-time/' },
+    ],
+  },
+  {
+    id: 'press-2026-12-21-cac-40',
+    date: '2026-12-21',
+    section: 'Marchés',
+    title: 'Le CAC 40 franchit 8 200 points, Vinci décroche',
+    text: `La Bourse de Paris a gagné 0,82 % lundi, à 8 221,56 points, dans des volumes réduits à l’approche de Noël. L’automobile a mené la hausse : Stellantis a pris 5,4 % et Renault 4,51 %. À l’inverse, Vinci a cédé 3,75 %, plus forte baisse de l’indice, après des abaissements d’objectifs de cours par Barclays et Bernstein. En Europe, le Dax a progressé de 1,26 % et le Stoxx 600 d’environ 0,5 %.`,
+    sources: [
+      { name: 'BFM Bourse', url: 'https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-dans-une-journee-peu-fournie-en-actualites-le-cac-40-repasse-au-dessus-des-8200-points-1176075.html' },
+      { name: 'Boursorama (Reuters)', url: 'https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-en-quete-de-son-rallye-de-noel-b96f94758858ff4f90d4881d29cfbac4' },
+      { name: 'Moneyvox', url: 'https://www.moneyvox.fr/bourse/actualites/111835/cac-40-en-hausse-vinci-plonge-le-journal-de-la-bourse-du-lundi-21-decembre-2026' },
+    ],
+  },
+  {
+    id: 'press-2026-12-21-taux-americains',
+    date: '2026-12-21',
+    section: 'Taux',
+    title: 'Le dix ans américain repasse au-dessus de 5 %',
+    text: `Le rendement du Trésor américain à dix ans est repassé lundi au-dessus de 5 %, à environ 5,02 %, soit près de 4 points de base de plus que vendredi ; les relevés vont de 5,01 % à 5,02 % selon les sources. Le deux ans gagne 5 points de base, à 4,86 %, et le trente ans évolue autour de 5,40 %. Le mouvement est attribué aux anticipations de nouvelles hausses de taux de la Fed, à deux jours de la publication de l’indice des prix PCE de novembre.`,
+    sources: [
+      { name: 'CNBC', url: 'https://cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html' },
+      { name: 'Babypips', url: 'https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21' },
+      { name: 'Quartz', url: 'https://qz.com/how-the-10-year-treasury-yield-rose-from-4-15-to-back-above-5' },
+    ],
+  },
+  {
     id: 'press-2026-12-21-anthropic-nasdaq-100',
     date: '2026-12-21',
     section: 'Structure de marché',
