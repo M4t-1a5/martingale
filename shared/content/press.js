@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-22-wall-street',
+    date: '2026-12-22',
+    section: 'Marchés',
+    title: 'Les puces mettent fin à la série de hausses de Wall Street',
+    text: `Wall Street a reculé mardi après quatre hausses d’affilée. Le S&P 500 a cédé 0,42 %, à 7 318,07 points, le Nasdaq 1,08 %, à 24 745,98, et le Dow Jones 0,04 %, à 49 781,23. L’indice des semi-conducteurs a chuté d’environ 4,6 %, tout comme Nvidia, après l’adoption par le Congrès d’un texte durcissant les exportations de puces d’IA vers la Chine. S&P Global a aussi abaissé d’un cran la note de crédit de Nvidia, à AA-. La majorité des valeurs du S&P 500 ont pourtant progressé.`,
+    sources: [
+      { name: 'CEO Economy', url: 'https://ceoeconomy.com/article/nyse-market-close-2026-12-22' },
+      { name: 'Toledo Blade (AP)', url: 'https://www.toledoblade.com/business/stock-market/2026/12/22/tech-stocks-fall-help-break-wall-streets-4-day-winning-streak/stories/20261222096' },
+      { name: 'NBC News', url: 'https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847' },
+    ],
+  },
+  {
+    id: 'press-2026-12-22-confiance-consommateurs',
+    date: '2026-12-22',
+    section: 'Macro',
+    title: 'États-Unis : la confiance des consommateurs chute de dix points',
+    text: `L’indice de confiance des consommateurs du Conference Board est tombé à 92,2 en décembre, contre 102,4 en novembre (chiffre révisé de 103,3), nettement sous les attentes, comprises entre 101,6 et 103,3 environ selon les sources. La composante « situation actuelle » perd 11,4 points, à 119,9, et celle des anticipations 9,2 points, à 73,8, sous le seuil de 80 associé à un risque de récession. L’institut cite la baisse des actions, la hausse des taux, l’inflation et un emploi perçu comme moins dynamique.`,
+    sources: [
+      { name: 'Conference Board (PR Newswire)', url: 'https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html' },
+      { name: 'Quartz', url: 'https://qz.com/us-consumer-confidence-drops-december-conference-board-122226' },
+      { name: 'Advisor Perspectives', url: 'https://www.advisorperspectives.com/dshort/updates/2026/12/22/consumer-confidence-conference-board-december-2026' },
+    ],
+  },
+  {
+    id: 'press-2026-12-22-cac-40',
+    date: '2026-12-22',
+    section: 'Marchés',
+    title: 'Le CAC 40 monte encore malgré la chute de Soitec',
+    text: `La Bourse de Paris a signé mardi une quatrième hausse consécutive : le CAC 40 a gagné 0,55 %, à 8 267,09 points, soit 45,53 points de plus que la veille. Les valeurs financières, automobiles et énergétiques ont soutenu l’indice, dont 31 membres ont terminé en hausse. Les semi-conducteurs ont en revanche souffert du vote américain restreignant les exportations vers la Chine : Soitec a perdu 8,43 % et STMicroelectronics 3,79 %, tandis qu’ASML cédait plus de 3 % à Amsterdam.`,
+    sources: [
+      { name: 'Boursorama (AFP)', url: 'https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-finit-en-hausse-4566d6b0242ad158d790da09d819cd6b' },
+      { name: 'BFM Bourse', url: 'https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-les-semi-conducteurs-ont-flanche-le-cac-40-poursuit-sa-remontee-vers-les-8300-points-1176161.html' },
+      { name: 'Idéal Investisseur', url: 'https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-gagne-du-terrain-en-cloture-mais-wall-street-et-les-puces-ai-gachent-la-fete-34321.html' },
+    ],
+  },
+  {
     id: 'press-2026-12-21-wall-street',
     date: '2026-12-21',
     section: 'Marchés',
