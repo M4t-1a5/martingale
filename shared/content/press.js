@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-23-wall-street',
+    date: '2026-12-23',
+    section: 'Marchés',
+    title: 'Le Dow Jones repasse les 50 000 points, Nvidia rebondit',
+    text: `Wall Street a repris sa hausse mercredi. Le S&P 500 a gagné 0,82 %, à 7 378,44 points, le Nasdaq 1,14 %, à 25 028,96, et le Dow Jones 325,23 points (+0,65 %), à 50 106,46. Nvidia a repris plus de 4 %, après sa chute de la veille. Les marchés ont salué la prolongation de la trêve commerciale entre Washington et Pékin, désormais valable jusqu’au 10 juillet. La progression a été large : la plupart des valeurs du S&P 500 ont fini en hausse.`,
+    sources: [
+      { name: 'AP (ABC News)', url: 'https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854' },
+      { name: 'Yahoo Finance', url: 'https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html' },
+      { name: 'WTOP (AP)', url: 'https://wtop.com/world/2026/12/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks' },
+    ],
+  },
+  {
+    id: 'press-2026-12-23-inflation-pce',
+    date: '2026-12-23',
+    section: 'Macro',
+    title: 'États-Unis : l’inflation PCE sous-jacente monte à 3,4 %',
+    text: `L’indice des prix PCE, mesure d’inflation suivie par la Fed, a augmenté de 3,8 % sur un an en novembre, après 3,9 % en octobre. Hors énergie et alimentation, il accélère de 3,3 % à 3,4 %, au plus haut depuis fin 2023. Sur un mois, la hausse est de 0,1 % pour l’indice global et d’environ 0,2 % pour le sous-jacent. Les revenus des ménages ont progressé de 0,3 % et leurs dépenses de 0,4 %. Les sources divergent sur le consensus : conforme pour les unes, dépassé pour d’autres.`,
+    sources: [
+      { name: 'Bureau of Economic Analysis', url: 'https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026' },
+      { name: 'Stock Analysis', url: 'https://stockanalysis.com/news/us-pce-inflation-november-2026/' },
+      { name: 'Finwire', url: 'https://finwire.io/news/forex-news/us-core-pce-nov-2026-rose-to-34-yy-q3-gdp-holds-at-43' },
+    ],
+  },
+  {
+    id: 'press-2026-12-23-cac-40-petrole',
+    date: '2026-12-23',
+    section: 'Marchés',
+    title: 'Cinquième hausse du CAC 40, le pétrole recule de 3,5 %',
+    text: `La Bourse de Paris a gagné 1,07 % mercredi, à 8 355,68 points, dans des volumes réduits à l’approche de Noël. Cette cinquième hausse consécutive porte son gain cumulé à 4,28 %. À Francfort, le Dax a pris 1,44 %. Le repli du pétrole a soutenu les actions : le baril de Brent a terminé à 90,65 dollars, en baisse de 3,5 %, et le WTI à 81,29 dollars, après des propos de Donald Trump écartant une attaque immédiate contre l’Iran.`,
+    sources: [
+      { name: 'Boursorama (Zonebourse)', url: 'https://www.boursorama.com/bourse/actualites/le-cac-40-recu-5-sur-5-de06d5464cbda902e5d2b26a84904eed' },
+      { name: 'BFM Bourse', url: 'https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-les-prix-du-petrole-chutent-le-cac-40-poursuit-son-ascension-vers-les-8400-points-1176228.html' },
+      { name: 'BBN Times', url: 'https://www.bbntimes.com/financial/oil-price-today-brent-90-65-iran-petrol-prices' },
+    ],
+  },
+  {
     id: 'press-2026-12-22-wall-street',
     date: '2026-12-22',
     section: 'Marchés',
