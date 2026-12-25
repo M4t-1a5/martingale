@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-25-inflation-tokyo',
+    date: '2026-12-25',
+    section: 'Macro',
+    title: 'Japon : l’inflation sous-jacente à Tokyo dépasse 3 %',
+    text: `À Tokyo, les prix hors produits frais ont augmenté de 3,1 % sur un an en décembre, après 2,9 % en novembre. C’est un peu moins que les 3,2 % attendus, mais la première fois depuis juin 2025 que cette mesure dépasse 3 %. L’indice global progresse lui aussi de 3,1 %, et l’indice hors produits frais et énergie de 2,6 %, après 2,5 %. Ces chiffres, qui précèdent les données nationales, paraissent une semaine après le relèvement du taux de la Banque du Japon à 1,5 %. Sa prochaine réunion est prévue les 21 et 22 janvier.`,
+    sources: [
+      { name: 'investingLive', url: 'https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/' },
+      { name: 'BusinessToday', url: 'https://www.businesstoday.com.my/2026/12/25/tokyo-core-inflation-accelerates-to-3-1-keeping-boj-rate-hike-in-view/' },
+      { name: 'PiQ Markets', url: 'https://piqmarkets.com/story/tokyo-core-inflation-accelerates-to-3-1-in-december' },
+    ],
+  },
+  {
+    id: 'press-2026-12-24-wall-street',
+    date: '2026-12-24',
+    section: 'Marchés',
+    title: 'Wall Street au plus haut depuis la mi-novembre avant Noël',
+    text: `Wall Street a encore progressé jeudi, lors d’une séance écourtée et peu animée. Le S&P 500 a gagné 0,71 %, à 7 430,93 points, sa meilleure clôture depuis le 13 novembre. Le Nasdaq a pris 0,63 %, à 25 187,15, et le Dow Jones 0,86 %, à 50 539,15. Les grandes valeurs technologiques ont profité de la prolongation de la trêve commerciale entre Washington et Pékin, tandis que l’indice des semi-conducteurs cédait 0,90 %. Sur la semaine, le S&P 500 gagne 1,78 %. Les marchés rouvriront lundi 28 décembre.`,
+    sources: [
+      { name: 'NGlobe News (Reuters)', url: 'https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24' },
+      { name: 'CEO Economy', url: 'https://ceoeconomy.com/article/nyse-market-close-2026-12-24' },
+      { name: 'Yahoo Finance', url: 'https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html' },
+    ],
+  },
+  {
+    id: 'press-2026-12-24-cac-40',
+    date: '2026-12-24',
+    section: 'Marchés',
+    title: 'Sixième hausse de suite pour le CAC 40 avant Noël',
+    text: `La Bourse de Paris a terminé jeudi en hausse de 0,32 %, à 8 382,20 points, lors d’une séance écourtée. Le CAC 40 signe ainsi une sixième progression consécutive, pour un gain cumulé de 4,61 %, et avance de 2,79 % sur la semaine. Depuis le début de l’année, sa hausse se limite à 2,86 %. La prolongation de la trêve commerciale sino-américaine et le reflux du pétrole ont soutenu l’indice, dans des volumes très faibles, inférieurs à 700 millions d’euros. La cotation reprendra lundi 28 décembre.`,
+    sources: [
+      { name: 'Boursorama', url: 'https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec' },
+      { name: 'BFM Bourse', url: 'https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-avant-la-pause-de-noel-le-cac-40-termine-en-hausse-porte-par-l-extension-de-la-treve-commerciale-entre-pekin-et-washington-1176274.html' },
+      { name: 'ad-hoc-news', url: 'https://www.ad-hoc-news.de/boerse/news/marktberichte/cac-40-closes-0-32-prozent-higher-at-8-382-20-on-thursday/70699845' },
+    ],
+  },
+  {
     id: 'press-2026-12-23-wall-street',
     date: '2026-12-23',
     section: 'Marchés',
