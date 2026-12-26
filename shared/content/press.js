@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-25-budget-japon',
+    date: '2026-12-25',
+    section: 'Taux',
+    title: 'Japon : budget record et charge de la dette au plus haut',
+    text: `Le gouvernement japonais a approuvé vendredi un projet de budget record de 151 660 milliards de yens pour l’exercice 2027, qui débute en avril. La charge de la dette atteindrait 34 700 milliards, un sommet, contre 31 300 milliards cette année. Le taux d’intérêt retenu pour ce calcul passe de 3,0 % à 3,9 %. Les émissions d’obligations nouvelles sont limitées à 39 510 milliards, sous le seuil de 40 000 milliards promis par la Première ministre Sanae Takaichi, grâce à la hausse attendue des recettes fiscales. Le Parlement doit encore voter le texte.`,
+    sources: [
+      { name: 'Investing.com (Reuters)', url: 'https://www.investing.com/news/economy-news/japans-cabinet-approves-record-budget-raising-sustainability-questions-5104052' },
+      { name: 'Xinhua', url: 'https://english.news.cn/20261225/9653c6a11d3645859858ad22a7d8486a/c.html' },
+      { name: 'Mainichi (Yahoo! News Japon)', url: 'https://news.yahoo.co.jp/articles/02e8c95903aa6dfd2e415c15416915c29e708e09' },
+    ],
+  },
+  {
+    id: 'press-2026-12-25-tokyo-shanghai',
+    date: '2026-12-25',
+    section: 'Marchés',
+    title: 'Tokyo recule dans les plus faibles échanges de l’année',
+    text: `La Bourse de Tokyo a cédé du terrain vendredi, alors que la plupart des places mondiales étaient fermées pour Noël. Le Nikkei 225 a perdu 0,61 %, à 60 245,04 points, et l’indice plus large Topix 0,37 %, à 3 910,96. Les valeurs liées à l’IA et aux semi-conducteurs, dont Advantest, ont pesé sur la cote. Les montants échangés sur le marché principal sont tombés au plus bas de l’année. À Shanghai, l’indice composite a fini à 3 557,74 points, en baisse de 0,7 % à 0,8 % selon les sources.`,
+    sources: [
+      { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOFL2553G0V21C26A2000000/' },
+      { name: 'Kabutan', url: 'https://kabutan.jp/news/marketnews/?b=n202612251000' },
+      { name: 'Click2Houston (AP)', url: 'https://www.click2houston.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/' },
+    ],
+  },
+  {
+    id: 'press-2026-12-25-options-bitcoin',
+    date: '2026-12-25',
+    section: 'Structure de marché',
+    title: 'Le bitcoin repasse 50 000 dollars le jour d’une grosse échéance d’options',
+    text: `Le bitcoin a gagné environ 4 % le jour de Noël, au-dessus de 50 000 dollars, alors que Wall Street et les ETF américains étaient à l’arrêt. Le même jour, à 8 heures UTC, expiraient sur Deribit des options portant sur quelque 195 000 bitcoins. Leur valeur notionnelle est estimée entre 9 et 10 milliards de dollars par la plupart des sources. Avant l’échéance, les options d’achat dominaient, avec environ 0,58 option de vente pour une option d’achat. Ce notionnel mesure la taille des positions, pas les sommes échangées.`,
+    sources: [
+      { name: 'FX Leaders', url: 'https://www.fxleaders.com/news/2026/12/25/bitcoin-price-tests-50000-after-9bn-christmas-options-expiry/' },
+      { name: 'CryptoSlate', url: 'https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/' },
+      { name: 'KuCoin', url: 'https://www.kucoin.com/news/flash/bitcoin-surpasses-50-300-on-christmas-day-amid-9-6-billion-options-expiry' },
+    ],
+  },
+  {
     id: 'press-2026-12-25-inflation-tokyo',
     date: '2026-12-25',
     section: 'Macro',
