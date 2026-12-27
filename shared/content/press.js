@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-27-profits-chine',
+    date: '2026-12-27',
+    section: 'Macro',
+    title: 'Chine : les profits industriels ralentissent nettement',
+    text: `Les profits des entreprises industrielles chinoises ont augmenté de 4,9 % sur un an en novembre, après 20,1 % en octobre, selon les chiffres officiels publiés dimanche. C’est leur plus faible progression en trois mois, dans un contexte de demande intérieure atone. Sur onze mois, ils atteignent 7 450 milliards de yuans, en hausse de 14,8 %. L’écart entre secteurs est très marqué : l’électronique, portée par l’IA, explique à elle seule 10 points de cette hausse, tandis que les profits de l’automobile chutent de 28,5 %.`,
+    sources: [
+      { name: 'Business Standard', url: 'https://www.business-standard.com/amp/world-news/china-s-industrial-profit-growth-slows-to-3-month-low-in-nov-on-weak-demand-126122700105_1.html' },
+      { name: 'Yahoo Finance', url: 'https://finance.yahoo.com/economy/articles/chinas-industrial-profit-growth-slows-024207349.html' },
+      { name: 'Xinhua', url: 'https://english.news.cn/20261227/62c8170e9b4a40c2ab32bc020177f72f/c.html' },
+    ],
+  },
+  {
+    id: 'press-2026-12-25-puces-chine',
+    date: '2026-12-25',
+    section: 'Marchés',
+    title: 'Puces : Pékin menace de riposter si Trump signe la loi',
+    text: `Donald Trump a annoncé jeudi qu’il signerait la loi restreignant l’accès de la Chine aux puces d’IA américaines, tout en jugeant qu’elle peut « causer beaucoup de problèmes ». Le texte maintient pendant au moins dix-huit mois l’interdiction d’y exporter les puces Blackwell de Nvidia et leurs équivalents. Pékin promet des « contre-mesures résolues » si la loi entre en vigueur ; les terres rares sont le principal point de tension. La trêve commerciale, prolongée de six mois, ne couvre pas ces contrôles. Aucune signature n’était confirmée dans les sources consultées dimanche matin.`,
+    sources: [
+      { name: 'Al Jazeera', url: 'https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill' },
+      { name: 'Axios', url: 'https://www.axios.com/2026/12/25/china-us-chips-rare-earths' },
+      { name: 'NPR', url: 'https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips' },
+    ],
+  },
+  {
+    id: 'press-2026-12-25-coinbase',
+    date: '2026-12-25',
+    section: 'Structure de marché',
+    title: 'Coinbase victime d’un vol le jour de Noël',
+    text: `La plateforme d’échange de cryptoactifs Coinbase a confirmé qu’un attaquant avait exploité, le jour de Noël, une faille dans le traitement des dépôts. Elle évoque « un petit montant » de sa propre trésorerie, sans le chiffrer, et assure que les fonds des clients ne sont pas touchés. Les analystes de la blockchain estiment les retraits suspects entre 80 et 86 millions de dollars, mais Coinbase n’a pas confirmé que tous étaient liés à l’attaque. La faille est corrigée. Bybit a gelé environ 604 000 USDC rattachés à l’affaire.`,
+    sources: [
+      { name: 'BleepingComputer', url: 'https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/' },
+      { name: 'Yahoo Finance', url: 'https://finance.yahoo.com/markets/crypto/articles/coinbase-hit-hackers-small-amount-214225156.html' },
+      { name: 'Crypto Briefing', url: 'https://cryptobriefing.com/bybit-freezes-usdc-coinbase-exploit/' },
+    ],
+  },
+  {
     id: 'press-2026-12-25-budget-japon',
     date: '2026-12-25',
     section: 'Taux',
