@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-28-banque-japon-opinions',
+    date: '2026-12-28',
+    section: 'Banques centrales',
+    title: 'Banque du Japon : la faiblesse du yen a pesé dans la hausse de taux',
+    text: `La Banque du Japon a publié lundi le résumé des opinions exprimées lors de sa réunion des 17 et 18 décembre, qui a porté son taux directeur à 1,5 %. Un membre y juge « important » le risque qu’il y aurait eu à différer la hausse, la faiblesse du yen pouvant alimenter l’inflation. Un autre estime que le taux reste loin d’un niveau restrictif. D’autres appellent à la prudence, et l’un évoque même une baisse si la reprise s’essoufflait. Aucun calendrier n’est fixé ; la prochaine réunion se tiendra les 21 et 22 janvier.`,
+    sources: [
+      { name: 'U.S. News (Reuters)', url: 'https://money.usnews.com/investing/news/articles/2026-12-27/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows' },
+      { name: 'investingLive', url: 'https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/' },
+      { name: 'Jiji Press', url: 'https://www.jiji.com/jc/article?k=2026122800275&g=eco' },
+    ],
+  },
+  {
+    id: 'press-2026-12-28-asie-puces',
+    date: '2026-12-28',
+    section: 'Marchés',
+    title: 'Les fabricants de puces font reculer les Bourses asiatiques',
+    text: `Les Bourses asiatiques reculaient lundi matin, dans des échanges réduits par les fêtes, après l’annonce de l’entrée en vigueur prochaine de la loi américaine sur les puces. À la mi-séance, le Nikkei 225 cédait 0,39 %, à 60 009,59 points, après être passé sous les 60 000 points, et le Topix 0,23 %, à 3 902,12. Vers 2 h 30 GMT, le Hang Seng perdait 1,0 % et Shanghai 0,2 %. Séoul et Taipei abandonnaient plus de 1 %, SK Hynix et Samsung menant la baisse. Ces cours sont provisoires, relevés avant les clôtures.`,
+    sources: [
+      { name: 'France 24 (AFP)', url: 'https://www.france24.com/en/live-news/20261228-asian-stocks-sink-as-trump-to-allow-us-chip-bill-to-become-law' },
+      { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOFL280YN0Y6A221C2000000/' },
+      { name: 'Kabutan', url: 'https://kabutan.jp/news/marketnews/?b=n202612280413' },
+    ],
+  },
+  {
+    id: 'press-2026-12-27-loi-puces',
+    date: '2026-12-27',
+    section: 'Marchés',
+    title: 'Puces : Trump ne signera pas la loi, mais la laisse passer',
+    text: `Volte-face de Donald Trump : après avoir promis de signer la loi durcissant le contrôle des exportations de puces, il a annoncé dimanche qu’il ne le ferait pas. Il la juge inutile et estime qu’elle « nuit gravement » à la relation avec la Chine. Il n’y met pas pour autant son veto : faute de signature ou de veto d’ici au 1er janvier, le texte entrera automatiquement dans le droit américain. Il impose notamment des dispositifs de localisation des puces exportées, pour éviter les détournements. Pékin a déjà promis des contre-mesures.`,
+    sources: [
+      { name: 'CNBC', url: 'https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html' },
+      { name: 'NBC News', url: 'https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142' },
+      { name: 'ABC News', url: 'https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507' },
+    ],
+  },
+  {
     id: 'press-2026-12-27-profits-chine',
     date: '2026-12-27',
     section: 'Macro',
