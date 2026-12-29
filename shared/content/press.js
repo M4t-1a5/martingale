@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-28-wall-street',
+    date: '2026-12-28',
+    section: 'Marchés',
+    title: 'Wall Street recule un peu après les frappes américaines sur Cuba',
+    text: `Wall Street a légèrement reculé lundi, après des frappes américaines visant le programme de drones et de missiles de Cuba. Le S&P 500 a perdu 0,16 %, à 7 418,97 points, le Dow Jones 0,11 %, à 50 481,92, et le Nasdaq 0,38 %, à 25 090,63. Plusieurs géants de la tech, dont Meta et Alphabet, ont pesé sur les indices, tandis que les croisiéristes et les compagnies aériennes baissaient. Le pétrole n’a pas conservé son bond initial : le Brent a fini en recul de 0,7 %. Le S&P 500 garde un gain de 8,4 % depuis le début de l’année.`,
+    sources: [
+      { name: 'ABC News (AP)', url: 'https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696' },
+      { name: 'Yahoo Finance (AP)', url: 'https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html' },
+      { name: 'CNBC', url: 'https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html' },
+    ],
+  },
+  {
+    id: 'press-2026-12-28-adjudications',
+    date: '2026-12-28',
+    section: 'Taux',
+    title: 'Le Trésor américain paie plus cher pour placer 139 milliards',
+    text: `Le Trésor américain a vendu lundi 139 milliards de dollars de titres, face à une demande en retrait. Les 69 milliards à deux ans sont partis à 4,864 %, le taux le plus élevé pour cette échéance depuis mai 2024, avec 2,47 dollars demandés pour un dollar offert. Les 70 milliards à cinq ans ont été placés à 4,888 %, contre 4,719 % en novembre. C’est 0,8 point de base au-dessus du taux coté juste avant la vente, un écart défavorable pour la quatorzième fois de suite. Le taux de couverture y tombe à 2,26, au plus bas depuis septembre.`,
+    sources: [
+      { name: 'StockAnalysis', url: 'https://stockanalysis.com/news/two-year-treasury-auction-december-2026/' },
+      { name: 'TokenPost', url: 'https://www.tokenpost.com/news/investing/83162' },
+      { name: 'RTTNews', url: 'https://www.rttnews.com/3725718/two-five-five-year-note-auctions-attract-below-average-demand.aspx' },
+    ],
+  },
+  {
+    id: 'press-2026-12-28-cac-40',
+    date: '2026-12-28',
+    section: 'Marchés',
+    title: 'Le CAC 40 termine au-dessus de 8 400 points',
+    text: `La Bourse de Paris a encore progressé lundi, malgré les frappes américaines sur Cuba et les tensions sino-américaines sur les puces. Le CAC 40 a gagné 0,23 %, à 8 401,16 points, sa septième hausse consécutive selon BFM Bourse et MoneyVox. TotalEnergies a pris 0,91 %, à 79,61 euros, tandis que STMicroelectronics a cédé 1,28 %, à 41,93 euros. L’indice parisien reste pourtant à la traîne en 2026 : il gagne environ 3 % depuis le 1er janvier, contre plus de 11 % pour le Stoxx Europe 600, selon XTB.`,
+    sources: [
+      { name: 'BFM Bourse', url: 'https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-faisant-fi-de-l-offensive-americaine-sur-cuba-et-des-craintes-sur-les-semi-conducteurs-le-cac-40-enchaine-une-septieme-hausse-consecutive-1176309.html' },
+      { name: 'Euronext', url: 'https://live.euronext.com/fr/product/indices/FR0003500008-XPAR' },
+      { name: 'XTB', url: 'https://www.xtb.com/fr/analyses-marches/cac-40-lanterne-rouge-europe-2026' },
+    ],
+  },
+  {
     id: 'press-2026-12-28-banque-japon-opinions',
     date: '2026-12-28',
     section: 'Banques centrales',
