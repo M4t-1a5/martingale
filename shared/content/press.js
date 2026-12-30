@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-29-wall-street',
+    date: '2026-12-29',
+    section: 'Marchés',
+    title: 'Les puces et la hausse des taux font reculer Wall Street',
+    text: `Wall Street a reculé mardi pour la deuxième séance de suite, freinée par les fabricants de puces et la remontée des taux longs. Le S&P 500 a perdu 0,34 %, à 7 393,40 points, le Dow Jones 0,05 %, à 50 455,94, et le Nasdaq 0,61 %, à 24 936,33. Micron a chuté de 4,5 %, sur fond d’inquiétudes liées à son concurrent chinois CXMT, et Nvidia a cédé 1,2 %. Le dix ans américain est repassé au-dessus de 5 %. Les investisseurs attendent mercredi le compte rendu de la réunion de décembre de la Fed.`,
+    sources: [
+      { name: 'CNBC', url: 'https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html' },
+      { name: 'Yahoo Finance (AP)', url: 'https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html' },
+      { name: 'FXEmpire', url: 'https://www.fxempire.com/forecasts/article/dow-jones-sp-500-and-nasdaq-100-fed-minutes-in-focus-after-tech-slide-1656238' },
+    ],
+  },
+  {
+    id: 'press-2026-12-29-adjudication-sept-ans',
+    date: '2026-12-29',
+    section: 'Taux',
+    title: 'La dernière adjudication américaine de l’année peine à séduire',
+    text: `Le Trésor américain a placé mardi 44 milliards de dollars de titres à sept ans, sa dernière émission à coupon de 2026, à 4,985 %, contre 4,708 % en novembre. C’est environ 1,5 point de base au-dessus du taux coté juste avant la vente, l’écart le plus défavorable pour cette échéance depuis décembre 2023. Le taux de couverture tombe à 2,30, au plus bas depuis 2021. Les acheteurs indirects, catégorie qui comprend les banques centrales étrangères, n’ont pris que 50,5 % des titres, leur plus faible part depuis février 2021.`,
+    sources: [
+      { name: 'Seeking Alpha', url: 'https://seekingalpha.com/news/4687340-u-s-7-year-notes-draw-weakest-demand-in-years-at-final-2026-coupon-auction?feed_item_type=news' },
+      { name: 'TokenPost', url: 'https://www.tokenpost.com/news/investing/83718' },
+      { name: 'The Factum', url: 'https://thefactum.ai/articles/fcaf5edb-4154-4a56-a4a7-710be77e3064' },
+    ],
+  },
+  {
+    id: 'press-2026-12-29-cac-40',
+    date: '2026-12-29',
+    section: 'Marchés',
+    title: 'Le CAC 40 s’arrête après sept hausses de suite',
+    text: `La Bourse de Paris a marqué une pause mardi, dans les faibles volumes de fin d’année. Le CAC 40 a cédé 0,06 %, à 8 396,09 points, et met fin à une série de sept hausses consécutives. En séance, il avait pourtant touché 8 416,33 points, un plus haut de trois mois. TotalEnergies a signé la plus forte progression de l’indice et Danone le plus fort recul, de 1,4 %, selon BFM Bourse. Le CAC 40 gagne environ 3 % en 2026, hors dividendes, et reste sous son record du 10 août.`,
+    sources: [
+      { name: 'BFM Bourse', url: 'https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-a-court-d-elan-le-cac-40-termine-en-tres-legere-baisse-et-met-fin-a-une-serie-de-sept-hausses-consecutives-1176356.html' },
+      { name: 'Euronext', url: 'https://live.euronext.com/fr/product/indices/FR0003500008-XPAR' },
+      { name: 'Boursorama', url: 'https://www.boursorama.com/bourse/actualites/la-geopolitique-ne-trouble-pas-la-treve-des-confiseurs-7af9f95e9b0d1bf8bdb7d63b733d455c' },
+    ],
+  },
+  {
     id: 'press-2026-12-28-wall-street',
     date: '2026-12-28',
     section: 'Marchés',
