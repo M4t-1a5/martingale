@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-30-wall-street',
+    date: '2026-12-30',
+    section: 'Marchés',
+    title: 'Troisième baisse de suite à Wall Street, le Dow sous 50 000',
+    text: `Wall Street a reculé mercredi pour la troisième séance de suite. Le S&P 500 a perdu 0,84 %, à 7 331,44 points, le Dow Jones environ 1 %, à 49 962,51, et le Nasdaq 0,83 %, à 24 729,82. Environ 86 % des valeurs du S&P 500 ont baissé, et Nvidia a cédé 2,5 %. Le compte rendu de la Fed a conforté l’attente de nouvelles hausses de taux, mais le repli était déjà largement engagé avant sa publication. Le dix ans américain évolue autour de 5,06 %. Le S&P 500 gagne encore 7,1 % en 2026.`,
+    sources: [
+      { name: 'ABC News (AP)', url: 'https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383' },
+      { name: 'BNN Bloomberg (AP)', url: 'https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/' },
+      { name: 'Finance in Time', url: 'https://financeintime.com/news/2026/12/30/wall-street-was-already-falling-for-a-third-day-when-the-fed-minutes-arrived' },
+    ],
+  },
+  {
+    id: 'press-2026-12-30-fed-compte-rendu',
+    date: '2026-12-30',
+    section: 'Banques centrales',
+    title: 'Fed : presque tous les responsables voient d’autres hausses de taux',
+    text: `La Réserve fédérale a publié mercredi le compte rendu de sa réunion des 8 et 9 décembre, qui a porté ses taux à 4 %-4,25 %, à l’unanimité. Presque tous les participants jugent que d’autres hausses seront probablement appropriées, sans préciser de calendrier. Deux d’entre eux voyaient même un intérêt à une hausse d’un demi-point en décembre, avant de se rallier au quart de point. La plupart estiment que le retour de l’inflation vers l’objectif de 2 % est au point mort. La prochaine réunion se tiendra les 26 et 27 janvier.`,
+    sources: [
+      { name: 'Réserve fédérale', url: 'https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf' },
+      { name: 'Bloomberg', url: 'https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike' },
+      { name: 'The Korea Times', url: 'https://www.koreatimes.co.kr/world/20261231/fed-minutes-signal-more-rate-hikes-heightened-inflation-concerns' },
+    ],
+  },
+  {
+    id: 'press-2026-12-30-cac-40',
+    date: '2026-12-30',
+    section: 'Marchés',
+    title: 'Le CAC 40 grappille 0,11 % à la veille de sa dernière séance',
+    text: `La Bourse de Paris a légèrement progressé mercredi, dans des volumes très faibles. Le CAC 40 a gagné 0,11 %, à 8 405,01 points, après avoir touché 8 420,75 points en séance, un plus haut de trois mois. Kering a pesé sur l’indice, avec un recul d’environ 2 % à la clôture. À une séance de la fin de l’année, le CAC 40 ne gagne qu’environ 3 % en 2026, hors dividendes. STMicroelectronics signe la meilleure performance annuelle de l’indice, avec près de 88 % de hausse selon Boursorama.`,
+    sources: [
+      { name: 'MoneyVox', url: 'https://www.moneyvox.fr/bourse/actualites/111938/le-cac-40-en-legere-hausse-kering-et-stellantis-souffrent-le-journal-de-la-bourse-du-mercredi-30-decembre-2026' },
+      { name: 'Idéal Investisseur', url: 'https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-au-plus-haut-depuis-3-mois-kering-plonge-de-plus-de-3-34356.html' },
+      { name: 'Boursorama', url: 'https://www.boursorama.com/bourse/actualites/les-gagnants-et-les-perdants-du-cac-40-en-2026-333f3dd540380d2ebeb96bf6541b4629' },
+    ],
+  },
+  {
     id: 'press-2026-12-29-wall-street',
     date: '2026-12-29',
     section: 'Marchés',
