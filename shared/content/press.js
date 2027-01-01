@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2026-12-31-wall-street',
+    date: '2026-12-31',
+    section: 'Marchés',
+    title: 'Wall Street finit 2026 sur une quatrième baisse de suite',
+    text: `Wall Street a terminé l’année jeudi par une quatrième baisse consécutive. Le S&P 500 a perdu 0,9 %, à 7 265,61 points, le Dow Jones 0,9 %, à 49 520,78, et le Nasdaq environ 1 %, à 24 493,17. Le repli a suivi un article du New York Times selon lequel la Maison-Blanche envisage de nouvelles frappes contre l’Iran. Le S&P 500 cède 1,1 % en décembre, son quatrième mois de baisse de suite. Il gagne tout de même 6,1 % en 2026, sa plus faible hausse annuelle depuis le recul de 2022.`,
+    sources: [
+      { name: 'Yahoo Finance (AP)', url: 'https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html' },
+      { name: 'BNN Bloomberg (AP)', url: 'https://www.bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/' },
+      { name: 'Kiplinger', url: 'https://kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today' },
+    ],
+  },
+  {
+    id: 'press-2026-12-31-taux-petrole',
+    date: '2026-12-31',
+    section: 'Taux',
+    title: 'Le dix ans américain finit l’année vers 5,2 %, le pétrole bondit',
+    text: `Le rendement du Trésor américain à dix ans a bondi jeudi à environ 5,2 %, contre 5,06 % la veille, son plus haut niveau de fin d’année depuis 1999. Le deux ans a pris près de 15 points de base, à 4,98 %, dans un marché peu actif. Le mouvement a suivi la flambée du pétrole, après des informations de presse sur de possibles frappes américaines contre l’Iran, sans décision annoncée à ce stade. Le brut américain WTI a gagné 5,9 %, à 80,87 dollars le baril, et le Brent environ 7 %, autour de 90 dollars.`,
+    sources: [
+      { name: 'CNBC', url: 'https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html' },
+      { name: 'Longbridge', url: 'https://longbridge.com/en/news/310221448' },
+      { name: 'Kiplinger', url: 'https://kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today' },
+    ],
+  },
+  {
+    id: 'press-2026-12-31-cac-40',
+    date: '2026-12-31',
+    section: 'Marchés',
+    title: 'Le CAC 40 ne gagne que 2,8 % en 2026, loin derrière l’Europe',
+    text: `La Bourse de Paris a fini l’année sur un repli de 0,32 %, à 8 377,92 points. Le CAC 40 gagne 2,80 % en 2026, ou 6,15 % avec les dividendes réinvestis. Hors dividendes, c’est bien moins que le Stoxx 600, qui progresse de 11,9 % selon Reuters et signe sa quatrième année de hausse consécutive. Les écarts sont considérables au sein de l’indice parisien : STMicroelectronics s’envole d’environ 86 %, tandis que Stellantis s’effondre de 69 %. Au total, vingt-six valeurs montent et quatorze baissent.`,
+    sources: [
+      { name: 'France Épargne', url: 'https://www.france-epargne.fr/news/cac-40-paris-gagne-moins-de-3-en-2026-contre-pres-de-12-pour-les-actions-europeennes' },
+      { name: 'Le Conseil Patrimoine', url: 'https://www.leconseilpatrimoine.fr/actualites/cac-40-bilan-2026-classement-40-valeurs/' },
+      { name: 'Business Recorder (Reuters)', url: 'https://www.brecorder.com/news/40456196/european-shares-end-2026-with-fourth-straight-annual-gain' },
+    ],
+  },
+  {
     id: 'press-2026-12-30-wall-street',
     date: '2026-12-30',
     section: 'Marchés',
