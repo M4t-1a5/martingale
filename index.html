@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Martingale</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="theme-color" content="#f3f5f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#080b14" media="(prefers-color-scheme: dark)">
+<meta name="description" content="Revue quotidienne de finance quantitative : un modèle par jour, dix minutes de lecture.">
+<meta name="martingale:mode" content="static">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Martingale">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&family=Newsreader:ital,opsz,wght@0,6..72,400..500;1,6..72,400&family=Geist:wght@400;500&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<a class="sr-only" href="#view">Aller au contenu</a>
+<header class="masthead">
+  <div class="wrap masthead-row">
+    <a class="brand" href="#aujourdhui" aria-label="Martingale, retour à l’édition du jour">
+      <span class="brand-word">Martin<b>g</b>ale</span>
+      <span class="brand-issue" id="brand-issue">N° —</span>
+    </a>
+    <nav class="nav" aria-label="Rubriques">
+      <a href="#aujourdhui" data-nav="aujourdhui">Aujourd’hui</a>
+      <a href="#modeles" data-nav="modeles">Modèles</a>
+      <a href="#algorithmes" data-nav="algorithmes">Algorithmes</a>
+      <a href="#figures" data-nav="figures">Figures</a>
+      <a href="#atlas" data-nav="atlas">Atlas</a>
+      <a href="#revue" data-nav="revue">Revue</a>
+      <a href="#colophon" data-nav="colophon">Colophon</a>
+    </nav>
+    <div class="tools">
+      <button class="icon-btn" id="open-search" type="button" aria-label="Rechercher (raccourci : barre oblique)">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>
+        <kbd class="kbd-hint">/</kbd>
+      </button>
+      <button class="icon-btn" id="theme" type="button" aria-label="Changer de thème">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M8 2.5v11" /><path d="M8 2.5a5.5 5.5 0 0 1 0 11z" fill="currentColor"/></svg>
+      </button>
+    </div>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+  </div>
+</header>
+
+<main id="view" tabindex="-1">
+  <div class="wrap page-head">
+    <p class="eyebrow">Martingale · revue quotidienne de finance quantitative</p>
+    <h1 class="page-title">Un modèle par jour, <em>dix minutes</em> de lecture.</h1>
+    <p class="page-intro">Chargement de l’édition du jour…</p>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-word">Martingale</p>
+        <p class="disclaimer">Revue pédagogique. Rien ici ne constitue un conseil en investissement. Les laboratoires utilisent des données simulées, signalées comme telles.</p>
+      </div>
+      <div><h4 class="label">Lire</h4><ul><li><a href="#aujourdhui">L’édition du jour</a></li><li><a href="#modeles">La bibliothèque</a></li><li><a href="#revue">Revue scientifique et presse</a></li></ul></div>
+      <div><h4 class="label">Explorer</h4><ul><li><a href="#algorithmes">Algorithmes</a></li><li><a href="#figures">Figures de marché</a></li><li><a href="#atlas">Atlas et crises</a></li></ul></div>
+      <div><h4 class="label">Fabrication</h4><ul><li><a href="#colophon">Colophon et API</a></li></ul></div>
+    </div>
+    <div class="footer-base">
+      <span class="eyebrow"><span class="status-dot" id="status-dot"></span><span id="status-text">Vérification du serveur…</span></span>
+      <span class="eyebrow">Éditions Martingale · Paris · 2026</span>
+    </div>
+  </div>
+</footer>
+<script type="module" src="js/main.js"></script>
+<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));</script>
+</body>
+</html>
