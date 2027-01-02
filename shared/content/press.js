@@ -5,6 +5,42 @@
 
 export const PRESS = [
   {
+    id: 'press-2027-01-02-de-shaw',
+    date: '2027-01-02',
+    section: 'Gestion alternative',
+    title: 'D.E. Shaw gagnerait jusqu’à 35,5 % en 2026',
+    text: `D.E. Shaw aurait signé en 2026 l’une de ses meilleures années. Son fonds phare Composite, de type multi-stratégie, aurait gagné 18,8 %, et Oculus, son deuxième fonds, surtout actif sur des paris macroéconomiques, 35,5 %. Ces chiffres, attribués à Bloomberg, sont des estimations qui proviennent d’une personne informée du dossier, pas d’une publication officielle de la société. En 2025, les deux fonds avaient gagné respectivement 18,5 % et 28,2 %, selon la même agence.`,
+    sources: [
+      { name: 'Head Topics (reprise de Bloomberg)', url: 'https://ca.headtopics.com/news/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-91187024' },
+      { name: 'The Factum', url: 'https://thefactum.ai/articles/4bfb874d-f8e1-49e6-97c3-c18249c55916' },
+      { name: 'Bloomberg (résultats 2025)', url: 'https://www.bloomberg.com/news/articles/2026-01-02/d-e-shaw-pauses-cash-returns-as-hedge-funds-soar-up-to-28' },
+    ],
+  },
+  {
+    id: 'press-2027-01-01-exportations-coree',
+    date: '2027-01-01',
+    section: 'Macro',
+    title: 'Corée du Sud : les puces font doubler les exportations',
+    text: `Les exportations sud-coréennes ont bondi de 103,3 % sur un an en décembre, à un record de 141,3 milliards de dollars, selon les données provisoires publiées vendredi. Les économistes interrogés par Reuters attendaient 87,9 %. Les semi-conducteurs, dopés par l’intelligence artificielle et la hausse des prix des mémoires, progressent de 258,5 %, à 74,45 milliards, soit plus de la moitié du total. Sur l’ensemble de 2026, les exportations augmentent de 68,2 %, à environ 1 193 milliards de dollars, et franchissent pour la première fois le seuil des 1 000 milliards.`,
+    sources: [
+      { name: 'The Korea Times', url: 'https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales' },
+      { name: 'Free Malaysia Today', url: 'https://www.freemalaysiatoday.com/category/business/2027/01/01/south-korea-s-exports-more-than-doubled-in-december-on-ai-boom' },
+      { name: 'N Globe News', url: 'https://nglobenews.com/en/article/south-korea-exports-record-141-billion-december-chips-258-percent-2026-full-year-1-19-trillion-2027-01-01' },
+    ],
+  },
+  {
+    id: 'press-2027-01-01-etf-bitcoin',
+    date: '2027-01-01',
+    section: 'Marchés',
+    title: 'ETF bitcoin : première année de retraits nets',
+    text: `Les ETF américains investis directement en bitcoin terminent 2026 sur environ 7,3 milliards de dollars de retraits nets, leur première année civile négative depuis leur lancement en janvier 2024. Tout s’est joué en fin d’année : les flux étaient encore positifs de 453,9 millions sur les dix premiers mois, avant un record mensuel de 6,2 milliards de sorties en novembre, puis 1,54 milliard en décembre. Le bitcoin a perdu plus de 43 % en 2026 et commence 2027 sous 50 000 dollars.`,
+    sources: [
+      { name: 'Cointelegraph', url: 'https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales' },
+      { name: 'Yahoo Finance', url: 'https://finance.yahoo.com/markets/crypto/articles/bitcoin-starts-2027-below-50k-183300481.html' },
+      { name: 'SpazioCrypto', url: 'https://en.spaziocrypto.com/etf/bitcoin-etf-outflows-2026-seven-billion-annual-balance/' },
+    ],
+  },
+  {
     id: 'press-2026-12-31-wall-street',
     date: '2026-12-31',
     section: 'Marchés',
